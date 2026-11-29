@@ -27,6 +27,8 @@ TEMAS = {
 }
 
 PORTADAS = {
+    "gota-sintomas-que-hacer": dict(tema="metabolismo", titular="¿Te duele de golpe el dedo gordo?",
+        sub="Gota: síntomas, qué hacer en un ataque y cómo prevenirla", dibujo=("pie_gota",)),
     "acido-urico-alto": dict(tema="metabolismo", titular="¿Tienes el ácido úrico alto?",
         sub="Valores normales, causas y relación con la gota", dibujo=("tubo_cristales",)),
     'palpitaciones-cardiacas': dict(tema="corazon", titular="¿Notas latidos extraños?", sub="Qué observar y cuándo llamar al 112", dibujo=("corazon_ecg",)),
@@ -300,6 +302,19 @@ def tubo_cristales(c):
     for x1, y1, x2, y2 in agujas:
         s += f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="#fff3b0" stroke-width="9" stroke-linecap="round"/>'
     return s + lupa(268, 140, 58)
+
+
+def pie_gota(c):
+    """Pie de frente con el dedo gordo inflamado (rojo) y destellos de dolor."""
+    s = '<ellipse cx="200" cy="255" rx="95" ry="120" fill="#fff"/>'
+    s += '<rect x="105" y="250" width="190" height="130" rx="40" fill="#fff"/>'
+    dedos = [(128, 128, 34), (178, 112, 20), (214, 116, 17), (246, 128, 15), (274, 146, 13)]
+    for i, (x, y, r) in enumerate(dedos):
+        s += f'<circle cx="{x}" cy="{y}" r="{r}" fill="{"#e53935" if i == 0 else "#fff"}"/>'
+    s += '<circle cx="128" cy="128" r="50" fill="none" stroke="#ffd23f" stroke-width="6" stroke-dasharray="12 10"/>'
+    for x1, y1, x2, y2 in [(60, 70, 85, 92), (128, 30, 128, 62), (40, 140, 72, 135), (190, 50, 172, 76)]:
+        s += f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="#ffd23f" stroke-width="8" stroke-linecap="round"/>'
+    return s
 
 
 def dibujo_svg(spec, c, fondo):

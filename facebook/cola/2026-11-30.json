@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-11-30",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "gota-sintomas-que-hacer.html",
+      "texto": "¿Te has despertado de madrugada con el dedo gordo del pie hinchado, rojo y tan sensible que molesta hasta la sábana? Así suele empezar un ataque de gota. Normalmente mejora en una o dos semanas, y mientras tanto ayudan el hielo, el reposo y elevar el pie. Te contamos cuándo ir a urgencias y cómo evitar nuevos ataques.\n\nGuía completa: https://cuerpobajolalupa.es/guias/gota-sintomas-que-hacer.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "hemoglobina-glicosilada-hba1c.html",
+      "texto": "¿Sabes qué es la HbA1c que aparece en tu análisis? A diferencia de la glucosa en ayunas, que es una foto del momento, resume cómo ha estado tu azúcar en sangre durante las últimas semanas. Por debajo de 5,7 % es normal; de 5,7 a 6,4 % se habla de prediabetes.\n\nGuía completa: https://cuerpobajolalupa.es/guias/hemoglobina-glicosilada-hba1c.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "sintomas-infarto.html",
+      "texto": "Un infarto no siempre se parece al de las películas. En mujeres, personas mayores y personas con diabetes son más frecuentes síntomas menos típicos, como cansancio, falta de aire o una molestia parecida a una indigestión. Ante una presión en el pecho que se extiende al brazo, la espalda o la mandíbula, llama al 112 sin esperar.\n\nGuía completa: https://cuerpobajolalupa.es/guias/sintomas-infarto.html"
+    }
+  ]
+}
