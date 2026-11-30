@@ -4,7 +4,7 @@
     {
       "id": "corazon",
       "nombre": "Corazón y tensión",
-      "descripcion": "Tensión arterial, infarto y salud cardiovascular",
+      "descripcion": "Tensión arterial, pulsaciones, infarto y salud cardiovascular",
       "guias": [
         {
           "archivo": "tension-arterial-valores-normales.html",
@@ -25,6 +25,10 @@
         {
           "archivo": "sintomas-infarto.html",
           "corto": "Síntomas de infarto"
+        },
+        {
+          "archivo": "frecuencia-cardiaca-normal.html",
+          "corto": "Pulsaciones normales"
         },
         {
           "archivo": "palpitaciones-cardiacas.html",

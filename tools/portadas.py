@@ -27,6 +27,8 @@ TEMAS = {
 }
 
 PORTADAS = {
+    "frecuencia-cardiaca-normal": dict(tema="corazon", titular="¿Cuántas pulsaciones son normales?",
+        sub="Adultos en reposo: de 60 a 100 por minuto", dibujo=("reloj_pulso", "60-100")),
     "gota-sintomas-que-hacer": dict(tema="metabolismo", titular="¿Te duele de golpe el dedo gordo?",
         sub="Gota: síntomas, qué hacer en un ataque y cómo prevenirla", dibujo=("pie_gota",)),
     "acido-urico-alto": dict(tema="metabolismo", titular="¿Tienes el ácido úrico alto?",
@@ -315,6 +317,18 @@ def pie_gota(c):
     for x1, y1, x2, y2 in [(60, 70, 85, 92), (128, 30, 128, 62), (40, 140, 72, 135), (190, 50, 172, 76)]:
         s += f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="#ffd23f" stroke-width="8" stroke-linecap="round"/>'
     return s
+
+
+def reloj_pulso(c, valor):
+    return (
+        '<rect x="135" y="0" width="130" height="110" rx="20" fill="#27313d"/><rect x="135" y="290" width="130" height="110" rx="20" fill="#27313d"/>'
+        '<rect x="85" y="75" width="230" height="250" rx="56" fill="#fff"/>'
+        '<rect x="110" y="100" width="180" height="200" rx="40" fill="#fde8e9"/>'
+        f'<path d="M200 168 C 176 150 158 140 166 124 C 174 110 192 112 200 126 C 208 112 226 110 234 124 C 242 140 224 150 200 168 Z" fill="{c}"/>'
+        f'<text x="200" y="238" font-size="50" font-weight="900" fill="{INK}" text-anchor="middle">{valor}</text>'
+        '<text x="200" y="272" font-size="24" font-weight="700" fill="#4b5a6a" text-anchor="middle">lpm</text>'
+        '<rect x="315" y="170" width="16" height="50" rx="6" fill="#cfd8df"/>'
+    )
 
 
 def dibujo_svg(spec, c, fondo):

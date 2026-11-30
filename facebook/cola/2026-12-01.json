@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-01",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "frecuencia-cardiaca-normal.html",
+      "texto": "¿Sabes cuántas pulsaciones tienes en reposo? En un adulto lo normal es entre 60 y 100 por minuto, y en deportistas entrenados es frecuente tener de 40 a 60. Te explicamos cómo tomarte el pulso bien, qué significa tenerlo alto o bajo y cuándo hay que llamar al 112.\n\nGuía completa: https://cuerpobajolalupa.es/guias/frecuencia-cardiaca-normal.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "magnesio-para-que-sirve.html",
+      "texto": "¿Necesitas tomar magnesio en pastillas? Un adulto necesita entre 310 y 420 mg al día y la mayoría lo cubre con verduras de hoja verde, legumbres, frutos secos y cereales integrales. Los suplementos no se aconsejan de forma general y pueden ser peligrosos si tienes una enfermedad del riñón.\n\nGuía completa: https://cuerpobajolalupa.es/guias/magnesio-para-que-sirve.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "tension-arterial-valores-normales.html",
+      "texto": "¿Has oído que la tensión normal es «100 más tu edad»? Es un mito. Las fuentes oficiales no fijan en adultos una cifra normal distinta para cada década: la referencia sigue siendo menos de 120/80 mmHg. Lo que sí cambia con los años es el riesgo de que suba.\n\nGuía completa: https://cuerpobajolalupa.es/guias/tension-arterial-valores-normales.html"
+    }
+  ]
+}
