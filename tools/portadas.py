@@ -27,6 +27,8 @@ TEMAS = {
 }
 
 PORTADAS = {
+    "hipercolesterolemia-familiar": dict(tema="colesterol", titular="¿Colesterol alto en toda la familia?",
+        sub="Cómo se hereda y con qué cifra de LDL se sospecha", dibujo=("arteria",)),
     "frecuencia-cardiaca-normal": dict(tema="corazon", titular="¿Cuántas pulsaciones son normales?",
         sub="Adultos en reposo: de 60 a 100 por minuto", dibujo=("reloj_pulso", "60-100")),
     "gota-sintomas-que-hacer": dict(tema="metabolismo", titular="¿Te duele de golpe el dedo gordo?",

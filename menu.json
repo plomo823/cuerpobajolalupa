@@ -39,7 +39,7 @@
     {
       "id": "colesterol",
       "nombre": "Colesterol",
-      "descripcion": "LDL, HDL, triglicéridos y cómo bajarlos",
+      "descripcion": "LDL, HDL, triglicéridos, colesterol genético y cómo bajarlos",
       "guias": [
         {
           "archivo": "colesterol-valores-normales.html",
@@ -60,6 +60,10 @@
         {
           "archivo": "trigliceridos-altos.html",
           "corto": "Triglicéridos altos"
+        },
+        {
+          "archivo": "hipercolesterolemia-familiar.html",
+          "corto": "Hipercolesterolemia familiar"
         }
       ]
     },

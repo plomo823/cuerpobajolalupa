@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-02",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "hipercolesterolemia-familiar.html",
+      "texto": "¿Comes bien, te mueves y aun así tienes el colesterol LDL muy alto? Puede ser hipercolesterolemia familiar, una alteración genética que se tiene desde el nacimiento. Los CDC la sospechan con un LDL de más de 190 mg/dL en adultos, y cada hijo de una persona afectada tiene un 50 % de probabilidades de heredarla. Te explicamos las señales, las pruebas y por qué conviene estudiar a toda la familia.\n\nGuía completa: https://cuerpobajolalupa.es/guias/hipercolesterolemia-familiar.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "glucosa-ayunas-valores-normales.html",
+      "texto": "¿Te ha salido la glucosa en ayunas en 110? Una cifra normal es inferior a 100 mg/dL; entre 100 y 125 se habla de prediabetes, y desde 126, de diabetes, aunque el diagnóstico suele confirmarse repitiendo la prueba otro día. Te contamos cómo prepararte para el análisis y qué hacer según tu resultado.\n\nGuía completa: https://cuerpobajolalupa.es/guias/glucosa-ayunas-valores-normales.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "apnea-del-sueno.html",
+      "texto": "¿Roncas y alguien te ha dicho que dejas de respirar mientras duermes? Puede ser apnea del sueño: el aire deja de pasar por la garganta unos segundos y el cerebro tiene que despertarse a medias para volver a respirar, muchas veces cada hora. Si además te entra sueño al volante, no conduzcas y coméntalo con tu médico.\n\nGuía completa: https://cuerpobajolalupa.es/guias/apnea-del-sueno.html"
+    }
+  ]
+}
