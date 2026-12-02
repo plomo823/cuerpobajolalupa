@@ -11,6 +11,10 @@
           "corto": "Tensión arterial normal"
         },
         {
+          "archivo": "tension-140-90-es-alta.html",
+          "corto": "Tensión 140/90: ¿es alta?"
+        },
+        {
           "archivo": "tension-alta-sintomas.html",
           "corto": "Tensión alta: síntomas"
         },

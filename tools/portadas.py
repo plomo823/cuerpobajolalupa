@@ -27,6 +27,8 @@ TEMAS = {
 }
 
 PORTADAS = {
+    "tension-140-90-es-alta": dict(tema="corazon", titular="¿140/90 es tensión alta?",
+        sub="En consulta, 140/90; en casa, 135/85", dibujo=("tensiometro", "140", "90")),
     "hipercolesterolemia-familiar": dict(tema="colesterol", titular="¿Colesterol alto en toda la familia?",
         sub="Cómo se hereda y con qué cifra de LDL se sospecha", dibujo=("arteria",)),
     "frecuencia-cardiaca-normal": dict(tema="corazon", titular="¿Cuántas pulsaciones son normales?",
@@ -85,7 +87,7 @@ INK = "#1b2430"
 def tensiometro(c, sys_="", dia="", ok=False):
     pantalla = (
         f'<text x="118" y="150" font-size="22" font-weight="700" fill="#4b5a6a">SYS</text>'
-        f'<text x="290" y="170" font-size="76" font-weight="900" fill="{INK}" text-anchor="end">{sys_}</text>'
+        f'<text x="290" y="170" font-size="{64 if len(sys_) >= 3 else 76}" font-weight="900" fill="{INK}" text-anchor="end">{sys_}</text>'
         f'<text x="118" y="215" font-size="22" font-weight="700" fill="#4b5a6a">DIA</text>'
         f'<text x="290" y="228" font-size="56" font-weight="900" fill="{INK}" text-anchor="end">{dia}</text>'
     ) if not ok else (

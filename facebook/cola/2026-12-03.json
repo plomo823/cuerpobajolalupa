@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-03",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "tension-140-90-es-alta.html",
+      "texto": "¿Te ha salido la tensión en 140/90? En la consulta es justo el límite a partir del cual las guías europeas hablan de hipertensión, pero si te la mides en casa el límite es más bajo: 135/85. Eso sí, una sola lectura no diagnostica. Te explicamos qué significa tu cifra, cuándo es urgente y qué hacer, con un clasificador para tu lectura.\n\nGuía completa: https://cuerpobajolalupa.es/guias/tension-140-90-es-alta.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "trigliceridos-altos.html",
+      "texto": "¿Es malo tener los triglicéridos en 200? Según MedlinePlus, 200 mg/dL ya entra en la franja de triglicéridos altos (de 200 a 499). Normalmente no dan síntomas y solo se detectan con un análisis, así que merece la pena entender bien el resultado y comentarlo con tu médico.\n\nGuía completa: https://cuerpobajolalupa.es/guias/trigliceridos-altos.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "insomnio.html",
+      "texto": "¿Das vueltas en la cama sin poder dormir? Apuntar durante unos días a qué hora te acuestas, cuánto tardas en dormirte y cómo te encuentras al día siguiente ayuda mucho a entender qué pasa y a explicárselo a tu médico. Te contamos qué observar y cuándo pedir ayuda.\n\nGuía completa: https://cuerpobajolalupa.es/guias/insomnio.html"
+    }
+  ]
+}
