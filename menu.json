@@ -54,6 +54,10 @@
           "corto": "Colesterol LDL alto"
         },
         {
+          "archivo": "colesterol-no-hdl.html",
+          "corto": "Colesterol no HDL"
+        },
+        {
           "archivo": "colesterol-hdl-bajo.html",
           "corto": "Colesterol HDL bajo"
         },

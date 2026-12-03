@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-04",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "colesterol-no-hdl.html",
+      "texto": "¿Has visto «colesterol no HDL» en tu análisis y no sabes qué es? Es tu colesterol total menos el HDL, y reúne todo el colesterol de las partículas que pueden obstruir las arterias. En adultos lo deseable es que esté por debajo de 130 mg/dL, y desde 160 se considera alto. Te explicamos cómo calcularlo y qué objetivo te toca según tu riesgo.\n\nGuía completa: https://cuerpobajolalupa.es/guias/colesterol-no-hdl.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "palpitaciones-cardiacas.html",
+      "texto": "¿Notas a veces el corazón latiendo con fuerza o como si se saltara un latido? La mayoría de las veces las palpitaciones no son graves y suelen tener que ver con el estrés, la cafeína o el ejercicio. Pero si vienen con dolor en el pecho, falta de aire, sudor o mareo, hay que llamar al 112. Repasa las causas frecuentes y cuándo pedir cita.\n\nGuía completa: https://cuerpobajolalupa.es/guias/palpitaciones-cardiacas.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "prediabetes.html",
+      "texto": "¿Sabías que la prediabetes se puede frenar a tiempo? En un gran estudio de prevención, perder entre un 5 y un 7 % del peso y moverse más redujo el riesgo de diabetes un 58 %, según los CDC. Te contamos qué cifras de glucosa y HbA1c indican prediabetes y qué puedes hacer.\n\nGuía completa: https://cuerpobajolalupa.es/guias/prediabetes.html"
+    }
+  ]
+}
