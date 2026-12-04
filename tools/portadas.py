@@ -29,6 +29,8 @@ TEMAS = {
 PORTADAS = {
     "tension-140-90-es-alta": dict(tema="corazon", titular="¿140/90 es tensión alta?",
         sub="En consulta, 140/90; en casa, 135/85", dibujo=("tensiometro", "140", "90")),
+    "colesterol-240-es-malo": dict(tema="colesterol", titular="¿Colesterol en 240? ¿Es malo?",
+        sub="Deseable: menos de 200 mg/dL. Alto: desde 240", dibujo=("analisis",)),
     "colesterol-no-hdl": dict(tema="colesterol", titular="¿Sabes qué es el colesterol no HDL?",
         sub="Total menos HDL: lo deseable, menos de 130 mg/dL", dibujo=("analisis",)),
     "hipercolesterolemia-familiar": dict(tema="colesterol", titular="¿Colesterol alto en toda la familia?",

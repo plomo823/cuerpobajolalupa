@@ -50,6 +50,10 @@
           "corto": "Colesterol: valores normales"
         },
         {
+          "archivo": "colesterol-240-es-malo.html",
+          "corto": "Colesterol 200, 240 o 300"
+        },
+        {
           "archivo": "colesterol-ldl-alto.html",
           "corto": "Colesterol LDL alto"
         },

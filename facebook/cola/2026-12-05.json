@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-05",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "colesterol-240-es-malo.html",
+      "texto": "¿Te ha salido el colesterol en 240 y no sabes si es malo? En adultos lo deseable es estar por debajo de 200 mg/dL; de 200 a 239 es el límite superior y desde 240 se considera alto. Pero el total no lo dice todo: te explicamos qué otras cifras del análisis mirar y qué hacer en cada caso.\n\nGuía completa: https://cuerpobajolalupa.es/guias/colesterol-240-es-malo.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "hemoglobina-glicosilada-hba1c.html",
+      "texto": "¿Sabes qué significa la hemoglobina glicosilada de tu análisis? Refleja tu azúcar de los últimos dos o tres meses y no hace falta ir en ayunas. Lo normal es menos del 5,7 %; de 5,7 a 6,4 % es prediabetes y desde 6,5 % hay que confirmar si es diabetes con otra prueba.\n\nGuía completa: https://cuerpobajolalupa.es/guias/hemoglobina-glicosilada-hba1c.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "sintomas-infarto.html",
+      "texto": "¿Sabrías reconocer un infarto? El síntoma más típico es una presión u opresión en el centro del pecho que puede extenderse a los brazos, la espalda, el cuello o la mandíbula, a menudo con falta de aire, náuseas o sudor frío. En mujeres, mayores y personas con diabetes las señales pueden ser menos típicas. Ante la duda, llama al 112.\n\nGuía completa: https://cuerpobajolalupa.es/guias/sintomas-infarto.html"
+    }
+  ]
+}
