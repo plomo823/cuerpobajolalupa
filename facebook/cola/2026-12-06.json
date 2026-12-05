@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-06",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "ronquidos.html",
+      "texto": "¿Roncar es peligroso? No todas las personas que roncan tienen apnea del sueño, pero la mayoría de las que tienen apnea roncan. Si además alguien te ha visto dejar de respirar, te despiertas atragantándote o tienes mucho sueño durante el día, conviene consultar. Te contamos qué medidas ayudan a roncar menos.\n\nGuía completa: https://cuerpobajolalupa.es/guias/ronquidos.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "presion-en-casa.html",
+      "texto": "¿Sabías que en casa el límite de la tensión es más bajo que en la consulta? Según la Sociedad Europea de Cardiología, si te la mides en casa se habla de hipertensión desde 135/85. Para que la media sirva, mídete mañana y noche durante al menos 3 días (mejor 7), con dos lecturas cada vez.\n\nGuía completa: https://cuerpobajolalupa.es/guias/presion-en-casa.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "higado-graso.html",
+      "texto": "¿Cuánto peso hay que perder para mejorar el hígado graso? Según el NIDDK, perder al menos un 3-5 % del peso puede reducir la grasa del hígado, y un 7-10 % puede ayudar a reducir la inflamación y la fibrosis. Te explicamos cómo plantearlo y qué análisis mirar con tu médico.\n\nGuía completa: https://cuerpobajolalupa.es/guias/higado-graso.html"
+    }
+  ]
+}

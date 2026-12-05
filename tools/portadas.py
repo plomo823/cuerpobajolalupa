@@ -77,6 +77,8 @@ PORTADAS = {
         sub="Suele no dar síntomas. Perder un 3-5 % del peso ayuda", dibujo=("higado",)),
     "apnea-del-sueno": dict(tema="sueno", titular="¿Roncas? Podría ser apnea del sueño",
         sub="Síntomas, diagnóstico y tratamiento", dibujo=("cama",)),
+    "ronquidos": dict(tema="sueno", titular="¿Roncar es peligroso?",
+        sub="Cuándo consultar y cómo dejar de roncar", dibujo=("cama",)),
     "dormir-corazon": dict(tema="sueno", titular="¿Cuántas horas debes dormir?",
         sub="Adultos: de 7 a 9 horas. Tabla por edad", dibujo=("reloj_luna", "7-9 h")),
     "caminar-corazon": dict(tema="habitos", titular="¿Cuánto hay que caminar a la semana?",
