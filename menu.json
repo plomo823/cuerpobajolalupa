@@ -144,8 +144,12 @@
     {
       "id": "habitos",
       "nombre": "Hábitos y nutrición",
-      "descripcion": "Ejercicio, vitaminas y minerales",
+      "descripcion": "Sal, ejercicio, vitaminas y minerales",
       "guias": [
+        {
+          "archivo": "cuanta-sal-al-dia.html",
+          "corto": "Cuánta sal al día"
+        },
         {
           "archivo": "caminar-corazon.html",
           "corto": "Caminar y salud del corazón"

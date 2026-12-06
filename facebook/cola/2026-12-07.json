@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-07",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "cuanta-sal-al-dia.html",
+      "texto": "¿Sabes cuánta sal tomas al día? La OMS aconseja menos de 5 gramos, más o menos una cucharadita, y en España tomamos de media 9,8 gramos, según la AESAN. Lo curioso es que cerca del 72 % no sale del salero, sino de los alimentos transformados. Te explicamos cómo leer la sal en las etiquetas y cómo reducirla.\n\nGuía completa: https://cuerpobajolalupa.es/guias/cuanta-sal-al-dia.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "tension-alta-sintomas.html",
+      "texto": "«Me duele la cabeza, ¿será la tensión?» En la mayoría de los casos la tensión alta no da síntomas, por eso la única forma de saberlo es medirla. Se habla de hipertensión con 140/90 o más en días distintos, y los síntomas suelen aparecer con 180/120 o más. Te contamos qué hacer según tu cifra.\n\nGuía completa: https://cuerpobajolalupa.es/guias/tension-alta-sintomas.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "caminar-corazon.html",
+      "texto": "¿Hacen falta 10.000 pasos al día? No: las recomendaciones de la OMS se expresan en minutos e intensidad, no en un número de pasos. Lo que cuenta es sumar al menos 150 minutos a la semana de actividad moderada. Te explicamos cómo saber si tu ritmo es suficiente.\n\nGuía completa: https://cuerpobajolalupa.es/guias/caminar-corazon.html"
+    }
+  ]
+}

@@ -85,6 +85,8 @@ PORTADAS = {
         sub="Lo que recomienda la OMS y si hacen falta 10.000 pasos", dibujo=("huellas", "150-300 min")),
     "magnesio-para-que-sirve": dict(tema="habitos", titular="Magnesio: ¿para qué sirve?",
         sub="Alimentos ricos y síntomas de falta", dibujo=("magnesio",)),
+    "cuanta-sal-al-dia": dict(tema="habitos", titular="¿Cuánta sal puedes tomar al día?",
+        sub="La OMS: menos de 5 g. En España tomamos 9,8 g", dibujo=("salero", "5 g")),
 }
 
 INK = "#1b2430"
@@ -259,6 +261,20 @@ def magnesio(c):
         '<path d="M240 380 C 230 320 280 290 360 300 C 350 350 300 385 240 380 Z" fill="#2e9e6a"/>'
         '<path d="M245 375 C 280 345 315 325 352 305" fill="none" stroke="#1d7a4e" stroke-width="5"/>'
         '<path d="M330 70 l18 -40 l18 40 Z" fill="#ffd23f" transform="rotate(20 348 50)"/>'
+    )
+
+
+def salero(c, texto):
+    granos = "".join(f'<rect x="{x}" y="{y}" width="9" height="9" rx="2" fill="#fff" transform="rotate({r} {x} {y})"/>'
+                     for x, y, r in [(70, 300, 20), (95, 335, -15), (60, 350, 40), (120, 365, 10), (85, 380, -30)])
+    return (
+        '<path d="M150 60 h100 l20 60 h-140 Z" fill="#cfd8df"/>'
+        '<circle cx="180" cy="85" r="6" fill="#27313d"/><circle cx="200" cy="80" r="6" fill="#27313d"/><circle cx="220" cy="85" r="6" fill="#27313d"/>'
+        '<path d="M130 120 h140 l25 230 a20 20 0 0 1 -20 22 h-150 a20 20 0 0 1 -20 -22 Z" fill="#fff"/>'
+        f'<rect x="140" y="215" width="120" height="70" rx="14" fill="{c}"/>'
+        f'<text x="200" y="265" font-size="44" font-weight="900" fill="#fff" text-anchor="middle">{texto}</text>'
+        + granos +
+        '<circle cx="325" cy="300" r="44" fill="#ffd23f"/><path d="M300 300 h50" stroke="#27313d" stroke-width="10" stroke-linecap="round"/>'
     )
 
 
