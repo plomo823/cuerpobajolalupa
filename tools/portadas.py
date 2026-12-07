@@ -87,6 +87,8 @@ PORTADAS = {
         sub="Alimentos ricos y síntomas de falta", dibujo=("magnesio",)),
     "cuanta-sal-al-dia": dict(tema="habitos", titular="¿Cuánta sal puedes tomar al día?",
         sub="La OMS: menos de 5 g. En España tomamos 9,8 g", dibujo=("salero", "5 g")),
+    "dieta-dash": dict(tema="habitos", titular="¿Qué comer para bajar la tensión?",
+        sub="Dieta DASH: puede bajarla en solo 2 semanas", dibujo=("plato",)),
 }
 
 INK = "#1b2430"
@@ -354,6 +356,25 @@ def reloj_pulso(c, valor):
         f'<text x="200" y="238" font-size="50" font-weight="900" fill="{INK}" text-anchor="middle">{valor}</text>'
         '<text x="200" y="272" font-size="24" font-weight="700" fill="#4b5a6a" text-anchor="middle">lpm</text>'
         '<rect x="315" y="170" width="16" height="50" rx="6" fill="#cfd8df"/>'
+    )
+
+
+def plato(c):
+    return (
+        '<circle cx="200" cy="200" r="150" fill="#fff"/>'
+        '<circle cx="200" cy="200" r="118" fill="none" stroke="#e3e9ee" stroke-width="6"/>'
+        '<path d="M200 200 L200 90 A110 110 0 0 1 310 200 Z" fill="#2e9e6a"/>'
+        '<path d="M200 200 L310 200 A110 110 0 0 1 200 310 Z" fill="#e2545b"/>'
+        '<path d="M200 200 L200 310 A110 110 0 0 1 90 200 Z" fill="#e8b04a"/>'
+        '<path d="M200 200 L90 200 A110 110 0 0 1 200 90 Z" fill="#cfe3f5"/>'
+        '<path d="M200 90 V310 M90 200 H310" stroke="#fff" stroke-width="6"/>'
+        '<path d="M232 130 c10 -22 34 -26 48 -14" fill="none" stroke="#1d7a4e" stroke-width="7" stroke-linecap="round"/>'
+        '<circle cx="250" cy="248" r="16" fill="#c8323a"/><circle cx="270" cy="270" r="12" fill="#c8323a"/>'
+        '<rect x="125" y="230" width="44" height="16" rx="8" fill="#b5713c"/><rect x="140" y="258" width="40" height="14" rx="7" fill="#b5713c"/>'
+        '<path d="M130 160 q20 -30 45 -10" fill="none" stroke="#1c64c4" stroke-width="7" stroke-linecap="round"/>'
+        '<rect x="22" y="110" width="14" height="190" rx="7" fill="#cfd8df"/>'
+        '<rect x="364" y="110" width="14" height="190" rx="7" fill="#cfd8df"/>'
+        f'<path d="M335 60 l14 28 l30 4 l-22 21 l6 30 l-28 -15 l-28 15 l6 -30 l-22 -21 l30 -4 Z" fill="#ffd23f"/>'
     )
 
 

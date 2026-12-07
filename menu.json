@@ -151,6 +151,10 @@
           "corto": "Cuánta sal al día"
         },
         {
+          "archivo": "dieta-dash.html",
+          "corto": "Dieta DASH"
+        },
+        {
           "archivo": "caminar-corazon.html",
           "corto": "Caminar y salud del corazón"
         },

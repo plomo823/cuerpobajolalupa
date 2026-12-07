@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-08",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "dieta-dash.html",
+      "texto": "¿Sabías que lo que comes puede bajar la tensión en solo dos semanas? Es lo que demostraron los estudios de la dieta DASH, según los Institutos Nacionales de Salud de EE. UU. Propone, por ejemplo, 4-5 raciones de verdura y 4-5 de fruta al día, y el mayor efecto se vio con menos sal. Te explicamos las raciones, un menú de ejemplo y cómo empezar en 5 pasos.\n\nGuía completa: https://cuerpobajolalupa.es/guias/dieta-dash.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "tension-baja.html",
+      "texto": "¿Te mareas al levantarte de la cama o del sofá? Puede ser hipotensión ortostática: la tensión baja más de lo normal al ponerte de pie. Se habla de tensión baja por debajo de 90/60 mmHg, y si siempre la tienes así y no notas nada, suele ser normal para ti. Te contamos cuándo conviene consultar y qué hacer en el día a día.\n\nGuía completa: https://cuerpobajolalupa.es/guias/tension-baja.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "colesterol-valores-normales.html",
+      "texto": "¿Tienes el HDL en 45? Según MedlinePlus, en las mujeres se considera bajo por debajo de 50 mg/dL y en los hombres por debajo de 40. Por eso el colesterol total no lo dice todo: hay que mirar el desglose. Te explicamos cómo leer cada cifra de tu análisis.\n\nGuía completa: https://cuerpobajolalupa.es/guias/colesterol-valores-normales.html"
+    }
+  ]
+}
