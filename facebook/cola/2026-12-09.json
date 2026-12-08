@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-09",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "alimentos-ricos-en-potasio.html",
+      "texto": "¿Crees que el plátano es el alimento con más potasio? Un plátano mediano tiene 422 mg, pero una taza de lentejas cocidas llega a 731 mg y media taza de orejones, a 755 mg. La OMS aconseja a los adultos al menos 3.510 mg al día para ayudar a controlar la tensión. Te damos la tabla completa por ración y te contamos quién debe tener cuidado con el exceso.\n\nGuía completa: https://cuerpobajolalupa.es/guias/alimentos-ricos-en-potasio.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "sintomas-infarto.html",
+      "texto": "¿Sabes qué aumenta el riesgo de infarto? El tabaco, la tensión, el colesterol y la glucosa altos, el sobrepeso y la falta de ejercicio son factores que se pueden cambiar. También cuentan la edad y tener un padre o hermano con enfermedad coronaria antes de los 55 años, o una madre o hermana antes de los 65. Ante síntomas, llama siempre al 112.\n\nGuía completa: https://cuerpobajolalupa.es/guias/sintomas-infarto.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "glucosa-ayunas-valores-normales.html",
+      "texto": "¿Vas a hacerte un análisis de glucosa? Para que el resultado sirva hacen falta al menos 8 horas sin comer ni beber nada salvo agua, por eso se suele hacer a primera hora. Una glucosa en ayunas normal es inferior a 100 mg/dL. Te explicamos qué significa tu cifra y cuándo conviene repetir la prueba.\n\nGuía completa: https://cuerpobajolalupa.es/guias/glucosa-ayunas-valores-normales.html"
+    }
+  ]
+}

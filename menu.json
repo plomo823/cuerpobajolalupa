@@ -144,7 +144,7 @@
     {
       "id": "habitos",
       "nombre": "Hábitos y nutrición",
-      "descripcion": "Sal, ejercicio, vitaminas y minerales",
+      "descripcion": "Sal, potasio, dieta DASH, ejercicio, vitaminas y minerales",
       "guias": [
         {
           "archivo": "cuanta-sal-al-dia.html",
@@ -153,6 +153,10 @@
         {
           "archivo": "dieta-dash.html",
           "corto": "Dieta DASH"
+        },
+        {
+          "archivo": "alimentos-ricos-en-potasio.html",
+          "corto": "Alimentos ricos en potasio"
         },
         {
           "archivo": "caminar-corazon.html",

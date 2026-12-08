@@ -89,6 +89,8 @@ PORTADAS = {
         sub="La OMS: menos de 5 g. En España tomamos 9,8 g", dibujo=("salero", "5 g")),
     "dieta-dash": dict(tema="habitos", titular="¿Qué comer para bajar la tensión?",
         sub="Dieta DASH: puede bajarla en solo 2 semanas", dibujo=("plato",)),
+    "alimentos-ricos-en-potasio": dict(tema="habitos", titular="¿Qué alimentos tienen más potasio?",
+        sub="Tabla por ración y mínimo diario (OMS)", dibujo=("potasio",)),
 }
 
 INK = "#1b2430"
@@ -375,6 +377,22 @@ def plato(c):
         '<rect x="22" y="110" width="14" height="190" rx="7" fill="#cfd8df"/>'
         '<rect x="364" y="110" width="14" height="190" rx="7" fill="#cfd8df"/>'
         f'<path d="M335 60 l14 28 l30 4 l-22 21 l6 30 l-28 -15 l-28 15 l6 -30 l-22 -21 l30 -4 Z" fill="#ffd23f"/>'
+    )
+
+
+def potasio(c):
+    return (
+        '<rect x="70" y="60" width="170" height="170" rx="26" fill="#fff"/>'
+        '<text x="92" y="100" font-size="26" font-weight="800" fill="#6b7785">19</text>'
+        f'<text x="155" y="190" font-size="96" font-weight="900" fill="{c}" text-anchor="middle">K</text>'
+        f'<text x="155" y="220" font-size="20" font-weight="700" fill="{INK}" text-anchor="middle">Potasio</text>'
+        '<path d="M150 330 C 210 360 300 330 345 250 C 352 236 340 228 330 238 C 290 300 220 320 160 305 C 140 300 135 322 150 330 Z" fill="#ffd23f"/>'
+        '<path d="M330 238 l14 -22" stroke="#8a6d1a" stroke-width="9" stroke-linecap="round"/>'
+        '<path d="M175 312 C 235 320 290 295 325 250" fill="none" stroke="#e8b04a" stroke-width="5"/>'
+        '<ellipse cx="300" cy="120" rx="58" ry="40" fill="#b5713c"/>'
+        '<ellipse cx="300" cy="112" rx="46" ry="26" fill="#9c5e2f"/>'
+        '<circle cx="282" cy="108" r="7" fill="#e8b04a"/><circle cx="302" cy="102" r="7" fill="#e8b04a"/><circle cx="318" cy="112" r="7" fill="#e8b04a"/><circle cx="292" cy="120" r="7" fill="#e8b04a"/>'
+        '<circle cx="95" cy="320" r="34" fill="#c8323a"/><path d="M95 286 q6 -14 18 -16" fill="none" stroke="#1d7a4e" stroke-width="6" stroke-linecap="round"/>'
     )
 
 
