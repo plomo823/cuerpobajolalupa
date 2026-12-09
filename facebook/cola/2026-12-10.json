@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-10",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "alcohol-y-tension-arterial.html",
+      "texto": "¿Una caña al día no hace nada a la tensión? En un análisis de siete estudios con más de 19.000 adultos, tomar unos 12 gramos de alcohol al día, algo más de una caña, ya se asoció a una tensión algo más alta con los años. El Ministerio de Sanidad recuerda que no hay un consumo seguro. Te explicamos cuántas UBE tiene cada bebida y qué hacer si eres hipertenso.\n\nGuía completa: https://cuerpobajolalupa.es/guias/alcohol-y-tension-arterial.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "tension-arterial-valores-normales.html",
+      "texto": "¿Tu tensión es normal? En un adulto, lo normal está por debajo de 120/80 mmHg, y esa cifra no cambia con la edad: lo de «100 más tu edad» es un mito. En España se habla de hipertensión a partir de 140/90 medida en dos días diferentes. Te contamos qué significa cada número y qué hacer según tu cifra.\n\nGuía completa: https://cuerpobajolalupa.es/guias/tension-arterial-valores-normales.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "colesterol-ldl-alto.html",
+      "texto": "¿Sabes qué línea del análisis mirar primero? El colesterol LDL, el «malo», debería estar por debajo de 100 mg/dL en un adulto sano. A partir de 160 se considera alto y desde 190, muy alto. Si ya has tenido un infarto o tienes diabetes, tu objetivo puede ser bastante más bajo: te explicamos por qué.\n\nGuía completa: https://cuerpobajolalupa.es/guias/colesterol-ldl-alto.html"
+    }
+  ]
+}

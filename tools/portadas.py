@@ -91,6 +91,8 @@ PORTADAS = {
         sub="Dieta DASH: puede bajarla en solo 2 semanas", dibujo=("plato",)),
     "alimentos-ricos-en-potasio": dict(tema="habitos", titular="¿Qué alimentos tienen más potasio?",
         sub="Tabla por ración y mínimo diario (OMS)", dibujo=("potasio",)),
+    "alcohol-y-tension-arterial": dict(tema="habitos", titular="¿El alcohol sube la tensión?",
+        sub="Bajo riesgo: menos de 1-2 UBE al día (Sanidad)", dibujo=("copa_tension",)),
 }
 
 INK = "#1b2430"
@@ -393,6 +395,23 @@ def potasio(c):
         '<ellipse cx="300" cy="112" rx="46" ry="26" fill="#9c5e2f"/>'
         '<circle cx="282" cy="108" r="7" fill="#e8b04a"/><circle cx="302" cy="102" r="7" fill="#e8b04a"/><circle cx="318" cy="112" r="7" fill="#e8b04a"/><circle cx="292" cy="120" r="7" fill="#e8b04a"/>'
         '<circle cx="95" cy="320" r="34" fill="#c8323a"/><path d="M95 286 q6 -14 18 -16" fill="none" stroke="#1d7a4e" stroke-width="6" stroke-linecap="round"/>'
+    )
+
+
+def copa_tension(c):
+    return (
+        '<path d="M70 70 h120 c0 70 -20 120 -60 128 c-40 -8 -60 -58 -60 -128 Z" fill="#fff"/>'
+        '<path d="M76 120 h108 c-6 40 -24 66 -54 72 c-30 -6 -48 -32 -54 -72 Z" fill="#8e1b2c"/>'
+        '<rect x="124" y="196" width="12" height="90" fill="#fff"/>'
+        '<ellipse cx="130" cy="292" rx="52" ry="12" fill="#fff"/>'
+        '<rect x="215" y="150" width="105" height="160" rx="14" fill="#ffd23f"/>'
+        '<path d="M320 185 h22 a22 22 0 0 1 22 22 v46 a22 22 0 0 1 -22 22 h-22" fill="none" stroke="#fff" stroke-width="14"/>'
+        '<path d="M208 150 c0 -30 30 -36 44 -26 c10 -18 44 -18 52 4 c20 -4 30 14 22 26 Z" fill="#fff"/>'
+        '<rect x="215" y="300" width="105" height="12" rx="6" fill="#fff"/>'
+        '<circle cx="245" cy="215" r="5" fill="#fff8d6"/><circle cx="285" cy="245" r="6" fill="#fff8d6"/><circle cx="260" cy="270" r="4" fill="#fff8d6"/>'
+        '<circle cx="120" cy="350" r="34" fill="#fff"/>'
+        f'<path d="M120 350 l18 -20" stroke="{c}" stroke-width="7" stroke-linecap="round"/><circle cx="120" cy="350" r="6" fill="{INK}"/>'
+        '<path d="M190 345 l18 -26 l18 26 Z" fill="#c8323a"/><path d="M208 370 v-36" stroke="#c8323a" stroke-width="10" stroke-linecap="round"/>'
     )
 
 
