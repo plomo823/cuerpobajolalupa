@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-11",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "cafe-y-tension-arterial.html",
+      "texto": "¿Tienes que dejar el café si tienes la tensión alta? La cafeína la sube, pero de forma breve: su efecto dura unas 4 a 6 horas y es menor en quien lo toma a diario. Para un adulto sano, hasta 400 mg de cafeína al día no plantea problemas. Te explicamos cuánta cafeína tiene cada bebida y cuándo conviene hablar con el médico.\n\nGuía completa: https://cuerpobajolalupa.es/guias/cafe-y-tension-arterial.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "frecuencia-cardiaca-normal.html",
+      "texto": "¿Te has tomado el pulso justo después del café? Entonces la cifra no vale. Para conocer tus pulsaciones en reposo, descansa antes al menos 10 minutos: en un adulto lo normal está entre 60 y 100 por minuto, y no cambia con la edad. Te contamos cómo medirlas bien y cuándo consultar.\n\nGuía completa: https://cuerpobajolalupa.es/guias/frecuencia-cardiaca-normal.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "trigliceridos-altos.html",
+      "texto": "¿Tienes los triglicéridos en 200? En adultos, lo saludable es estar por debajo de 150 mg/dL; de 150 a 199 es el límite alto y desde 200, altos. La buena noticia es que suelen responder bien a los cambios de hábitos. Te explicamos qué los sube y cómo bajarlos.\n\nGuía completa: https://cuerpobajolalupa.es/guias/trigliceridos-altos.html"
+    }
+  ]
+}

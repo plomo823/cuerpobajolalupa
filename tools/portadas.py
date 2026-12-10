@@ -93,6 +93,8 @@ PORTADAS = {
         sub="Tabla por ración y mínimo diario (OMS)", dibujo=("potasio",)),
     "alcohol-y-tension-arterial": dict(tema="habitos", titular="¿El alcohol sube la tensión?",
         sub="Bajo riesgo: menos de 1-2 UBE al día (Sanidad)", dibujo=("copa_tension",)),
+    "cafe-y-tension-arterial": dict(tema="habitos", titular="¿El café sube la tensión?",
+        sub="Adulto sano: hasta 400 mg de cafeína al día (EFSA)", dibujo=("taza_cafe",)),
 }
 
 INK = "#1b2430"
@@ -412,6 +414,22 @@ def copa_tension(c):
         '<circle cx="120" cy="350" r="34" fill="#fff"/>'
         f'<path d="M120 350 l18 -20" stroke="{c}" stroke-width="7" stroke-linecap="round"/><circle cx="120" cy="350" r="6" fill="{INK}"/>'
         '<path d="M190 345 l18 -26 l18 26 Z" fill="#c8323a"/><path d="M208 370 v-36" stroke="#c8323a" stroke-width="10" stroke-linecap="round"/>'
+    )
+
+
+def taza_cafe(c):
+    return (
+        '<path d="M150 70 c-20 20 20 34 0 58" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".8"/>'
+        '<path d="M195 60 c-20 22 20 36 0 64" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".8"/>'
+        '<path d="M240 70 c-20 20 20 34 0 58" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".8"/>'
+        '<path d="M95 150 h200 v90 c0 50 -40 80 -100 80 c-60 0 -100 -30 -100 -80 Z" fill="#fff"/>'
+        '<path d="M295 172 h18 a30 30 0 0 1 0 60 h-22" fill="none" stroke="#fff" stroke-width="16"/>'
+        '<ellipse cx="195" cy="150" rx="100" ry="16" fill="#6b3e1f"/>'
+        '<ellipse cx="195" cy="335" rx="135" ry="16" fill="#fff"/>'
+        f'<rect x="270" y="268" width="90" height="62" rx="10" fill="{INK}"/>'
+        '<text x="315" y="295" font-size="18" font-weight="800" fill="#ffd23f" text-anchor="middle">mmHg</text>'
+        '<path d="M288 318 l14 -10 l12 6 l16 -16 l14 8" fill="none" stroke="#7ee0a6" stroke-width="4" stroke-linecap="round"/>'
+        f'<circle cx="160" cy="235" r="20" fill="{c}" opacity=".25"/>'
     )
 
 
