@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-12",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "somnolencia-diurna.html",
+      "texto": "¿Te entra sueño todos los días aunque creas que duermes bastante? La somnolencia durante el día no es una enfermedad, sino un síntoma: lo más frecuente es dormir poco, pero también puede deberse a la apnea del sueño, a algunos medicamentos o a la depresión. Te explicamos las causas, las señales de alarma y cuándo conviene consultar.\n\nGuía completa: https://cuerpobajolalupa.es/guias/somnolencia-diurna.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "apnea-del-sueno.html",
+      "texto": "¿Roncas fuerte y alguien te ha dicho que dejas de respirar por la noche? Puede ser apnea del sueño: en España se estima que afecta a entre 5 y 7 millones de adultos, y la mayoría no lo sabe. Se confirma con un estudio del sueño y tiene tratamiento. Te contamos cómo reconocerla.\n\nGuía completa: https://cuerpobajolalupa.es/guias/apnea-del-sueno.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "prediabetes.html",
+      "texto": "¿Tu glucosa en ayunas sale entre 100 y 125 mg/dL? Con los criterios de la ADA, eso es prediabetes, igual que una hemoglobina glicosilada entre 5,7 y 6,4 %. No es diabetes, pero es un aviso que conviene escuchar. Te explicamos qué significa cada cifra y qué puedes hacer.\n\nGuía completa: https://cuerpobajolalupa.es/guias/prediabetes.html"
+    }
+  ]
+}

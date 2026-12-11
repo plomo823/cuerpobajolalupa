@@ -95,6 +95,8 @@ PORTADAS = {
         sub="Bajo riesgo: menos de 1-2 UBE al día (Sanidad)", dibujo=("copa_tension",)),
     "cafe-y-tension-arterial": dict(tema="habitos", titular="¿El café sube la tensión?",
         sub="Adulto sano: hasta 400 mg de cafeína al día (EFSA)", dibujo=("taza_cafe",)),
+    "somnolencia-diurna": dict(tema="sueno", titular="¿Tienes sueño todo el día?",
+        sub="Causas, señales de alarma y qué hacer", dibujo=("reloj_luna", "Zzz")),
 }
 
 INK = "#1b2430"

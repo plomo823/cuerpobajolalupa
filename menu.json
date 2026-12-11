@@ -138,6 +138,10 @@
         {
           "archivo": "insomnio.html",
           "corto": "Insomnio"
+        },
+        {
+          "archivo": "somnolencia-diurna.html",
+          "corto": "Somnolencia durante el día"
         }
       ]
     },
