@@ -97,6 +97,8 @@ PORTADAS = {
         sub="Adulto sano: hasta 400 mg de cafeína al día (EFSA)", dibujo=("taza_cafe",)),
     "somnolencia-diurna": dict(tema="sueno", titular="¿Tienes sueño todo el día?",
         sub="Causas, señales de alarma y qué hacer", dibujo=("reloj_luna", "Zzz")),
+    "piernas-inquietas": dict(tema="sueno", titular="¿Te hormiguean las piernas en la cama?",
+        sub="Síntomas, hierro y qué hacer para dormir", dibujo=("piernas_cama",)),
 }
 
 INK = "#1b2430"
@@ -435,13 +437,35 @@ def taza_cafe(c):
     )
 
 
+def piernas_cama(c, fondo):
+    """Cama con la manta y dos piernas que se mueven (líneas de movimiento)."""
+    ondas = "".join(
+        f'<path d="M{x} {y} q10 -12 20 0 q10 12 20 0" fill="none" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"/>'
+        for x, y in ((300, 150), (318, 120), (300, 90)))
+    return (
+        luna(95, 85, 46, fondo) +
+        '<rect x="30" y="200" width="22" height="170" rx="8" fill="#27313d"/>'
+        '<rect x="40" y="300" width="300" height="40" rx="10" fill="#27313d"/>'
+        '<ellipse cx="105" cy="262" rx="58" ry="30" fill="#fff"/><circle cx="112" cy="232" r="36" fill="#f2c9a5"/>'
+        '<path d="M82 218 C 94 190 140 190 148 218 Z" fill="#5a3b2e"/>'
+        '<rect x="140" y="240" width="150" height="66" rx="24" fill="#8fd3ff"/>'
+        # piernas que salen de la manta, una estirada y otra doblada hacia arriba
+        '<path d="M282 262 L340 250" stroke="#f2c9a5" stroke-width="26" stroke-linecap="round"/>'
+        '<path d="M282 286 L330 296" stroke="#f2c9a5" stroke-width="26" stroke-linecap="round"/>'
+        '<ellipse cx="352" cy="240" rx="12" ry="20" fill="#f2c9a5" transform="rotate(-20 352 240)"/>'
+        '<ellipse cx="345" cy="300" rx="12" ry="20" fill="#f2c9a5" transform="rotate(20 345 300)"/>'
+        + ondas +
+        f'<path d="M260 205 l18 -18 M372 270 l18 -6 M366 330 l16 10" stroke="#fff" stroke-width="6" stroke-linecap="round"/>'
+    )
+
+
 def dibujo_svg(spec, c, fondo):
     nombre, *args = spec
     if nombre == "tensiometro":
         inner = tensiometro(c, *args)
     elif nombre == "tensiometro_ok":
         inner = tensiometro(c, ok=True)
-    elif nombre in ("cama", "reloj_luna"):
+    elif nombre in ("cama", "reloj_luna", "piernas_cama"):
         inner = globals()[nombre](c, fondo, *args)
     else:
         inner = globals()[nombre](c, *args)

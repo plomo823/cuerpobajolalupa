@@ -121,7 +121,7 @@
     {
       "id": "sueno",
       "nombre": "Sueño",
-      "descripcion": "Horas de sueño, ronquidos y apnea del sueño",
+      "descripcion": "Horas de sueño, insomnio, ronquidos, apnea, somnolencia y piernas inquietas",
       "guias": [
         {
           "archivo": "apnea-del-sueno.html",
@@ -142,6 +142,10 @@
         {
           "archivo": "somnolencia-diurna.html",
           "corto": "Somnolencia durante el día"
+        },
+        {
+          "archivo": "piernas-inquietas.html",
+          "corto": "Piernas inquietas"
         }
       ]
     },

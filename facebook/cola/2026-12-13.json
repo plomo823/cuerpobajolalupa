@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-13",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "piernas-inquietas.html",
+      "texto": "¿Te metes en la cama y sientes una necesidad imperiosa de mover las piernas, que solo se calma al moverte o caminar? Puede ser el síndrome de piernas inquietas. Empeora por la tarde y por la noche, y una de las causas que hay que descartar es la falta de hierro (pero no lo tomes sin un análisis). Te explicamos cómo reconocerlo y qué hacer para dormir mejor.\n\nGuía completa: https://cuerpobajolalupa.es/guias/piernas-inquietas.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "dormir-corazon.html",
+      "texto": "¿Duermes 8 horas y aun así te levantas cansado? Las horas cuentan (un adulto necesita entre 7 y 9, según la Asociación Americana del Corazón), pero la calidad del sueño también. La apnea, las piernas inquietas o el insomnio pueden estropear el descanso. Te lo contamos con la tabla de horas por edad.\n\nGuía completa: https://cuerpobajolalupa.es/guias/dormir-corazon.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "colesterol-hdl-bajo.html",
+      "texto": "¿Sabías que en el análisis de colesterol hay una línea en la que, en general, cuanto más alta, mejor? Es el HDL, el colesterol «bueno»: en adultos lo ideal es tenerlo en 60 mg/dL o más, y se considera bajo por debajo de 40 en hombres y de 50 en mujeres. Te explicamos por qué baja y qué hábitos ayudan a subirlo.\n\nGuía completa: https://cuerpobajolalupa.es/guias/colesterol-hdl-bajo.html"
+    }
+  ]
+}
