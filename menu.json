@@ -81,9 +81,13 @@
     },
     {
       "id": "diabetes",
-      "nombre": "Diabetes y azúcar",
-      "descripcion": "Glucosa, HbA1c, prediabetes, resistencia a la insulina, síndrome metabólico, hígado graso, ácido úrico y gota",
+      "nombre": "Diabetes",
+      "descripcion": "Síntomas de diabetes, glucosa en ayunas, HbA1c, prediabetes y resistencia a la insulina",
       "guias": [
+        {
+          "archivo": "sintomas-diabetes-tipo-2.html",
+          "corto": "Síntomas de diabetes tipo 2"
+        },
         {
           "archivo": "glucosa-ayunas-valores-normales.html",
           "corto": "Glucosa en ayunas"
@@ -99,7 +103,14 @@
         {
           "archivo": "resistencia-a-la-insulina.html",
           "corto": "Resistencia a la insulina"
-        },
+        }
+      ]
+    },
+    {
+      "id": "metabolismo",
+      "nombre": "Metabolismo",
+      "descripcion": "Síndrome metabólico, hígado graso, ácido úrico y gota",
+      "guias": [
         {
           "archivo": "sindrome-metabolico.html",
           "corto": "Síndrome metabólico"
@@ -151,7 +162,7 @@
     },
     {
       "id": "habitos",
-      "nombre": "Hábitos y nutrición",
+      "nombre": "Hábitos",
       "descripcion": "Sal, potasio, alcohol, café, dieta DASH, ejercicio, vitaminas y minerales",
       "guias": [
         {

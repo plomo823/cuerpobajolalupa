@@ -99,6 +99,8 @@ PORTADAS = {
         sub="Causas, señales de alarma y qué hacer", dibujo=("reloj_luna", "Zzz")),
     "piernas-inquietas": dict(tema="sueno", titular="¿Te hormiguean las piernas en la cama?",
         sub="Síntomas, hierro y qué hacer para dormir", dibujo=("piernas_cama",)),
+    "sintomas-diabetes-tipo-2": dict(tema="diabetes", titular="¿Mucha sed, orinas a menudo y cansancio?",
+        sub="Síntomas de diabetes tipo 2 y cuándo ir al médico", dibujo=("glucometro", "126")),
 }
 
 INK = "#1b2430"

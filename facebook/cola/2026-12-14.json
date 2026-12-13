@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-14",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "sintomas-diabetes-tipo-2.html",
+      "texto": "¿Mucha sed, vas al baño a menudo (incluso por la noche) y te notas más cansado de lo normal? Son los síntomas más típicos de la diabetes tipo 2, pero suelen aparecer tan despacio que muchas personas no los notan durante años. En España, casi la mitad de los adultos con diabetes no sabía que la tenía. Te contamos las señales, cuáles son una urgencia y qué cifra de glucosa confirma el diagnóstico.\n\nGuía completa: https://cuerpobajolalupa.es/guias/sintomas-diabetes-tipo-2.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "hemoglobina-glicosilada-hba1c.html",
+      "texto": "¿Te han pedido la hemoglobina glicosilada y no sabes si ir en ayunas? No hace falta: la HbA1c refleja tu glucosa media de los últimos meses. Por debajo de 5,7 % es normal, de 5,7 a 6,4 % es prediabetes y desde 6,5 % se habla de diabetes. Te explicamos qué significa tu cifra, con tabla.\n\nGuía completa: https://cuerpobajolalupa.es/guias/hemoglobina-glicosilada-hba1c.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "tension-baja.html",
+      "texto": "¿Te mareas al levantarte de la cama o del sofá? Suele deberse a la hipotensión ortostática: al ponerte de pie, la tensión baja más de lo normal durante unos segundos. Levantarte despacio ayuda, y si te pasa a menudo conviene consultarlo. Te explicamos cuándo la tensión baja es normal y cuándo no.\n\nGuía completa: https://cuerpobajolalupa.es/guias/tension-baja.html"
+    }
+  ]
+}
