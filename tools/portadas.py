@@ -101,6 +101,8 @@ PORTADAS = {
         sub="Síntomas, hierro y qué hacer para dormir", dibujo=("piernas_cama",)),
     "sintomas-diabetes-tipo-2": dict(tema="diabetes", titular="¿Mucha sed, orinas a menudo y cansancio?",
         sub="Síntomas de diabetes tipo 2 y cuándo ir al médico", dibujo=("glucometro", "126")),
+    "glucosa-despues-de-comer": dict(tema="diabetes", titular="¿Tu glucosa después de comer es normal?",
+        sub="Sin diabetes: menos de 140 mg/dL a las 2 horas (ADA)", dibujo=("glucometro", "140")),
 }
 
 INK = "#1b2430"

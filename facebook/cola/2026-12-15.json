@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-15",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "glucosa-despues-de-comer.html",
+      "texto": "¿Te has medido el azúcar después de comer y no sabes si es mucho? En la prueba de sobrecarga oral, menos de 140 mg/dL a las 2 horas es normal. Si tienes diabetes, el objetivo habitual es menos de 180 mg/dL entre 1 y 2 horas después de empezar a comer. Te explicamos cuándo medirla, qué cambia en el embarazo y qué hacer si sale alta.\n\nGuía completa: https://cuerpobajolalupa.es/guias/glucosa-despues-de-comer.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "higado-graso.html",
+      "texto": "¿Se puede tener hígado graso sin beber alcohol? Sí: la forma más frecuente tiene que ver con el sobrepeso, la diabetes tipo 2, la resistencia a la insulina y los lípidos altos. La buena noticia es que en sus primeras fases puede mejorar mucho perdiendo peso de forma gradual. Te contamos qué es, qué análisis lo detectan y cómo revertirlo.\n\nGuía completa: https://cuerpobajolalupa.es/guias/higado-graso.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "cuanta-sal-al-dia.html",
+      "texto": "¿Sabes leer la sal en una etiqueta? Según la AESAN, 1,25 g de sal o más por cada 100 g es mucha sal, y 0,25 g o menos es poca. Y si la etiqueta solo da el sodio, multiplícalo por 2,5 para saber la sal. El límite para un adulto es menos de 5 gramos al día.\n\nGuía completa: https://cuerpobajolalupa.es/guias/cuanta-sal-al-dia.html"
+    }
+  ]
+}
