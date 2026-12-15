@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-16",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "hipoglucemia-sintomas-que-hacer.html",
+      "texto": "¿Sabrías qué hacer si a alguien le baja el azúcar de golpe? Temblor, sudor, hambre y mareo son las primeras señales, y por debajo de 70 mg/dL ya se considera hipoglucemia. Si está despierto: unos 15 gramos de azúcar rápido, esperar 15 minutos y volver a medir. Si está inconsciente, nada de comer ni beber: 112.\n\nGuía completa: https://cuerpobajolalupa.es/guias/hipoglucemia-sintomas-que-hacer.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "sindrome-metabolico.html",
+      "texto": "¿Una tensión un poco alta, unos triglicéridos un poco altos y algo de barriga? Por separado parecen poca cosa, pero juntos suman riesgo para el corazón y de diabetes tipo 2. Con 3 de 5 criterios se habla de síndrome metabólico. En la guía tienes tres ejemplos para entenderlo y cómo comprobarlo con tu último análisis.\n\nGuía completa: https://cuerpobajolalupa.es/guias/sindrome-metabolico.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "tension-140-90-es-alta.html",
+      "texto": "¿Por qué en unas webs 130/85 es hipertensión y en otras no? Porque hay dos criterios: en España se usa el europeo (140/90 o más en la consulta) y en Estados Unidos el umbral es más bajo. Y si te la mides en casa, el límite europeo es 135/85. Comprueba tu cifra con el clasificador de la guía.\n\nGuía completa: https://cuerpobajolalupa.es/guias/tension-140-90-es-alta.html"
+    }
+  ]
+}

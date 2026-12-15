@@ -103,6 +103,8 @@ PORTADAS = {
         sub="Síntomas de diabetes tipo 2 y cuándo ir al médico", dibujo=("glucometro", "126")),
     "glucosa-despues-de-comer": dict(tema="diabetes", titular="¿Tu glucosa después de comer es normal?",
         sub="Sin diabetes: menos de 140 mg/dL a las 2 horas (ADA)", dibujo=("glucometro", "140")),
+    "hipoglucemia-sintomas-que-hacer": dict(tema="diabetes", titular="¿Temblor y sudor frío? ¿Azúcar baja?",
+        sub="Hipoglucemia: menos de 70 mg/dL. Qué hacer paso a paso", dibujo=("glucometro", "62")),
 }
 
 INK = "#1b2430"

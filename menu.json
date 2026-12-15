@@ -82,7 +82,7 @@
     {
       "id": "diabetes",
       "nombre": "Diabetes",
-      "descripcion": "Síntomas de diabetes, glucosa en ayunas y después de comer, HbA1c, prediabetes y resistencia a la insulina",
+      "descripcion": "Síntomas de diabetes, glucosa en ayunas y después de comer, hipoglucemia, HbA1c, prediabetes y resistencia a la insulina",
       "guias": [
         {
           "archivo": "sintomas-diabetes-tipo-2.html",
@@ -95,6 +95,10 @@
         {
           "archivo": "glucosa-despues-de-comer.html",
           "corto": "Glucosa después de comer"
+        },
+        {
+          "archivo": "hipoglucemia-sintomas-que-hacer.html",
+          "corto": "Hipoglucemia (azúcar baja)"
         },
         {
           "archivo": "hemoglobina-glicosilada-hba1c.html",
