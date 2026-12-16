@@ -105,6 +105,8 @@ PORTADAS = {
         sub="Sin diabetes: menos de 140 mg/dL a las 2 horas (ADA)", dibujo=("glucometro", "140")),
     "hipoglucemia-sintomas-que-hacer": dict(tema="diabetes", titular="¿Temblor y sudor frío? ¿Azúcar baja?",
         sub="Hipoglucemia: menos de 70 mg/dL. Qué hacer paso a paso", dibujo=("glucometro", "62")),
+    "dieta-diabetes-tipo-2": dict(tema="diabetes", titular="¿Qué puedes comer si tienes diabetes?",
+        sub="Medio plato de verdura, un cuarto de proteína y un cuarto de hidratos", dibujo=("plato_diabetes",)),
 }
 
 INK = "#1b2430"
@@ -391,6 +393,23 @@ def plato(c):
         '<rect x="22" y="110" width="14" height="190" rx="7" fill="#cfd8df"/>'
         '<rect x="364" y="110" width="14" height="190" rx="7" fill="#cfd8df"/>'
         f'<path d="M335 60 l14 28 l30 4 l-22 21 l6 30 l-28 -15 l-28 15 l6 -30 l-22 -21 l30 -4 Z" fill="#ffd23f"/>'
+    )
+
+
+def plato_diabetes(c):
+    """Método del plato: mitad verdura, un cuarto proteína y un cuarto hidratos."""
+    return (
+        '<circle cx="200" cy="200" r="150" fill="#fff"/>'
+        '<circle cx="200" cy="200" r="122" fill="none" stroke="#e3e9ee" stroke-width="6"/>'
+        '<path d="M200 90 A110 110 0 0 0 200 310 Z" fill="#2e9e6a"/>'
+        '<path d="M200 200 L200 90 A110 110 0 0 1 310 200 Z" fill="#e2545b"/>'
+        '<path d="M200 200 L310 200 A110 110 0 0 1 200 310 Z" fill="#e8b04a"/>'
+        '<path d="M200 90 V310 M200 200 H310" stroke="#fff" stroke-width="6"/>'
+        '<text x="148" y="215" font-size="46" font-weight="800" fill="#fff" text-anchor="middle">½</text>'
+        '<text x="248" y="170" font-size="36" font-weight="800" fill="#fff" text-anchor="middle">¼</text>'
+        '<text x="248" y="256" font-size="36" font-weight="800" fill="#fff" text-anchor="middle">¼</text>'
+        '<rect x="22" y="110" width="14" height="190" rx="7" fill="#cfd8df"/>'
+        '<rect x="364" y="110" width="14" height="190" rx="7" fill="#cfd8df"/>'
     )
 
 

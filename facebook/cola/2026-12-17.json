@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-17",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "dieta-diabetes-tipo-2.html",
+      "texto": "¿Te han diagnosticado diabetes y no sabes qué poner en el plato? Empieza por esta regla: la mitad de verdura, un cuarto de proteína y un cuarto de hidratos, mejor integrales, con agua para beber. En la guía tienes la tabla de alimentos, cuántos hidratos hay en una ración de arroz, pan o fruta e ideas de menú.\n\nGuía completa: https://cuerpobajolalupa.es/guias/dieta-diabetes-tipo-2.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "presion-en-casa.html",
+      "texto": "¿Te sale la tensión más alta en casa unos días que otros? Un manguito pequeño, la vejiga llena, hablar o cruzar las piernas pueden cambiar la lectura. Descansa sentado al menos 5 minutos, toma varias medidas con un minuto entre ellas y apúntalas para tu médico.\n\nGuía completa: https://cuerpobajolalupa.es/guias/presion-en-casa.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "insomnio.html",
+      "texto": "¿Llevas un buen rato en la cama sin poder dormirte? MedlinePlus aconseja que, si pasan unos 30 minutos, te levantes, vayas a otra habitación y hagas algo tranquilo hasta que tengas sueño, en lugar de seguir dando vueltas. Más pautas y cuándo consultar, en la guía.\n\nGuía completa: https://cuerpobajolalupa.es/guias/insomnio.html"
+    }
+  ]
+}
