@@ -2,9 +2,9 @@
   "_instrucciones": "Cada guía nueva se añade aquí, en su tema, con su archivo (sin /guias/) y un título corto para el menú. Después ejecuta: python tools/build.py",
   "temas": [
     {
-      "id": "corazon",
-      "nombre": "Corazón y tensión",
-      "descripcion": "Tensión arterial, pulsaciones, infarto y salud cardiovascular",
+      "id": "tension",
+      "nombre": "Tensión",
+      "descripcion": "Valores normales, 140/90, mínima alta, síntomas, tensión baja y cómo medirla en casa",
       "guias": [
         {
           "archivo": "tension-arterial-valores-normales.html",
@@ -13,6 +13,10 @@
         {
           "archivo": "tension-140-90-es-alta.html",
           "corto": "Tensión 140/90: ¿es alta?"
+        },
+        {
+          "archivo": "tension-minima-alta.html",
+          "corto": "Tensión mínima alta"
         },
         {
           "archivo": "tension-alta-sintomas.html",
@@ -25,7 +29,14 @@
         {
           "archivo": "presion-en-casa.html",
           "corto": "Medir la tensión en casa"
-        },
+        }
+      ]
+    },
+    {
+      "id": "corazon",
+      "nombre": "Corazón",
+      "descripcion": "Síntomas de infarto, pulsaciones normales, palpitaciones y caminar para cuidar el corazón",
+      "guias": [
         {
           "archivo": "sintomas-infarto.html",
           "corto": "Síntomas de infarto"
@@ -37,6 +48,10 @@
         {
           "archivo": "palpitaciones-cardiacas.html",
           "corto": "Palpitaciones cardíacas"
+        },
+        {
+          "archivo": "caminar-corazon.html",
+          "corto": "Caminar y salud del corazón"
         }
       ]
     },
@@ -175,7 +190,7 @@
     {
       "id": "habitos",
       "nombre": "Hábitos",
-      "descripcion": "Sal, potasio, alcohol, café, dieta DASH, ejercicio, vitaminas y minerales",
+      "descripcion": "Sal, potasio, alcohol, café, dieta DASH, vitaminas y minerales",
       "guias": [
         {
           "archivo": "cuanta-sal-al-dia.html",
@@ -196,10 +211,6 @@
         {
           "archivo": "cafe-y-tension-arterial.html",
           "corto": "Café y tensión"
-        },
-        {
-          "archivo": "caminar-corazon.html",
-          "corto": "Caminar y salud del corazón"
         },
         {
           "archivo": "magnesio-para-que-sirve.html",

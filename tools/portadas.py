@@ -47,6 +47,8 @@ PORTADAS = {
         sub="Tabla con los valores de referencia y cuándo es alta", dibujo=("tensiometro", "130", "85")),
     "tension-alta-sintomas": dict(tema="corazon", titular="Tensión alta: ¿da síntomas?",
         sub="Síntomas, causas y qué hacer", dibujo=("tensiometro", "150", "90")),
+    "tension-minima-alta": dict(tema="corazon", titular="¿Tienes la mínima alta?",
+        sub="Límite: 90 en consulta, 85 en casa", dibujo=("tensiometro", "125", "92")),
     "tension-baja": dict(tema="corazon", titular="¿Tu tensión está baja?",
         sub="Por debajo de 90/60: síntomas y qué hacer", dibujo=("tensiometro", "88", "58")),
     "presion-en-casa": dict(tema="corazon", titular="¿Te mides bien la tensión en casa?",

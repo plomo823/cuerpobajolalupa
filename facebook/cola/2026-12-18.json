@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-18",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "tension-minima-alta.html",
+      "texto": "¿La máxima te sale bien, pero la mínima está en 90 o más? También cuenta: desde 90 en la consulta, u 85 de media en casa, se considera hipertensión aunque el otro número sea normal. Es más típico antes de los 55 años y casi nunca da síntomas. En la guía tienes la tabla de cifras, las causas y cómo bajarla.\n\nGuía completa: https://cuerpobajolalupa.es/guias/tension-minima-alta.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "como-bajar-el-colesterol.html",
+      "texto": "¿Por dónde empezar si te han dicho que bajes el colesterol? Elige solo dos cambios: por ejemplo, fruta en lugar de bollería y pan integral en lugar de blanco. Después suma paseos, revisa el sueño y el alcohol, y repite el análisis cuando te lo indique tu médico.\n\nGuía completa: https://cuerpobajolalupa.es/guias/como-bajar-el-colesterol.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "resistencia-a-la-insulina.html",
+      "texto": "¿Has oído hablar de la resistencia a la insulina y no sabes si la tienes? Casi nunca da síntomas, pero el análisis da pistas: una glucosa en ayunas de 100 a 125 mg/dL o una HbA1c de 5,7 a 6,4 % ya indican prediabetes. Moverse al menos 150 minutos a la semana es una de las medidas que más ayudan.\n\nGuía completa: https://cuerpobajolalupa.es/guias/resistencia-a-la-insulina.html"
+    }
+  ]
+}
