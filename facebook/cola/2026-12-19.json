@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-19",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "tension-alta-embarazo.html",
+      "texto": "¿Sabes a partir de qué cifra se considera alta la tensión en el embarazo? Desde 140/90 en dos tomas separadas al menos 4 horas, y desde 160/110 es grave. Un dolor de cabeza que no se va, cambios en la vista o dolor en la parte alta del abdomen son motivo para ir a urgencias, también en las semanas después del parto. En la guía tienes la tabla de cifras, qué es la preeclampsia y qué vigilar.\n\nGuía completa: https://cuerpobajolalupa.es/guias/tension-alta-embarazo.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "trigliceridos-altos.html",
+      "texto": "¿Te ha salido marcada la línea de los triglicéridos en el análisis? Por debajo de 150 mg/dL se consideran saludables; de 150 a 199, límite alto, y desde 200, altos. Casi nunca dan síntomas, por eso conviene saber leer esa cifra y qué cambios ayudan a bajarla.\n\nGuía completa: https://cuerpobajolalupa.es/guias/trigliceridos-altos.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "apnea-del-sueno.html",
+      "texto": "¿Roncas fuerte y alguien ha notado que dejas de respirar por la noche? Puede ser apnea del sueño, que en España afecta a entre 5 y 7 millones de adultos, la mayoría sin diagnosticar. Se confirma con un estudio del sueño y tiene tratamiento. Si te entra sueño al volante, no conduzcas y coméntalo con tu médico.\n\nGuía completa: https://cuerpobajolalupa.es/guias/apnea-del-sueno.html"
+    }
+  ]
+}
