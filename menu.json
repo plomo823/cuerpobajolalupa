@@ -4,7 +4,7 @@
     {
       "id": "tension",
       "nombre": "Tensión",
-      "descripcion": "Valores normales, 140/90, mínima alta, embarazo, síntomas, tensión baja y cómo medirla en casa",
+      "descripcion": "Valores normales, 140/90, mínima alta, en jóvenes, embarazo, síntomas, tensión baja y cómo medirla en casa",
       "guias": [
         {
           "archivo": "tension-arterial-valores-normales.html",
@@ -21,6 +21,10 @@
         {
           "archivo": "tension-alta-embarazo.html",
           "corto": "Tensión alta en el embarazo"
+        },
+        {
+          "archivo": "tension-alta-jovenes.html",
+          "corto": "Tensión alta en jóvenes"
         },
         {
           "archivo": "tension-alta-sintomas.html",

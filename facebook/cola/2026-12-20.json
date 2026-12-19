@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-20",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "tension-alta-jovenes.html",
+      "texto": "¿Crees que la tensión alta es solo cosa de mayores? En un informe de los CDC, casi 1 de cada 4 adultos de 18 a 39 años tenía hipertensión, y solo el 27 % lo sabía. Antes de los 40 los límites son los mismos (140/90 en consulta, 135/85 en casa), pero conviene confirmarla fuera de la consulta y buscar una causa. En la guía te contamos cuáles son las más frecuentes y cómo bajarla.\n\nGuía completa: https://cuerpobajolalupa.es/guias/tension-alta-jovenes.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "glucosa-ayunas-valores-normales.html",
+      "texto": "¿Te ha salido la glucosa en ayunas en 105 y no sabes si preocuparte? Por debajo de 100 mg/dL es normal; entre 100 y 125 se habla de prediabetes, y desde 126, de diabetes, aunque se confirma repitiendo la prueba otro día. Saberlo a tiempo da margen para actuar.\n\nGuía completa: https://cuerpobajolalupa.es/guias/glucosa-ayunas-valores-normales.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "piernas-inquietas.html",
+      "texto": "¿Te tumbas en el sofá o en la cama y sientes una necesidad imperiosa de mover las piernas? Puede ser el síndrome de piernas inquietas, que empeora por la tarde y por la noche y se alivia al moverse. Una de las causas que hay que descartar es la falta de hierro, pero toma hierro solo si te lo indica el médico tras un análisis.\n\nGuía completa: https://cuerpobajolalupa.es/guias/piernas-inquietas.html"
+    }
+  ]
+}

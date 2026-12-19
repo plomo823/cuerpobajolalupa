@@ -51,6 +51,8 @@ PORTADAS = {
         sub="Límite: 90 en consulta, 85 en casa", dibujo=("tensiometro", "125", "92")),
     "tension-alta-embarazo": dict(tema="corazon", titular="¿Tensión alta en el embarazo?",
         sub="Desde 140/90 es alta; desde 160/110, grave", dibujo=("tensiometro", "142", "92")),
+    "tension-alta-jovenes": dict(tema="corazon", titular="¿Tensión alta con menos de 40?",
+        sub="Alta desde 140/90; en casa, desde 135/85", dibujo=("tensiometro", "145", "95")),
     "tension-baja": dict(tema="corazon", titular="¿Tu tensión está baja?",
         sub="Por debajo de 90/60: síntomas y qué hacer", dibujo=("tensiometro", "88", "58")),
     "presion-en-casa": dict(tema="corazon", titular="¿Te mides bien la tensión en casa?",
