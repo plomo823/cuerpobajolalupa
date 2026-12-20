@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-21",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "alimentos-que-suben-el-colesterol.html",
+      "texto": "¿Sabes qué es lo que más sube el colesterol «malo»? No es el huevo: según MedlinePlus, es la grasa saturada de las carnes grasas, los embutidos, la mantequilla, el queso, el aceite de coco o de palma y la bollería. En la guía tienes una tabla con cada alimento y con qué cambiarlo, y qué pasa con las gambas y el café sin filtrar.\n\nGuía completa: https://cuerpobajolalupa.es/guias/alimentos-que-suben-el-colesterol.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "hemoglobina-glicosilada-hba1c.html",
+      "texto": "¿Te ha salido la hemoglobina glicosilada en 6,1 % y no sabes qué significa? Por debajo del 5,7 % es normal; del 5,7 al 6,4 % indica prediabetes, y desde el 6,5 %, diabetes si se confirma con otra prueba. Refleja tu glucosa media de los últimos 2-3 meses y no hace falta ir en ayunas.\n\nGuía completa: https://cuerpobajolalupa.es/guias/hemoglobina-glicosilada-hba1c.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "frecuencia-cardiaca-normal.html",
+      "texto": "¿Cuántas pulsaciones tienes ahora mismo, sentado y tranquilo? En un adulto en reposo lo normal son de 60 a 100 por minuto, también en personas mayores, y en deportistas entrenados pueden ser de 40 a 60. Para medirlas bien, espera 10 minutos en reposo.\n\nGuía completa: https://cuerpobajolalupa.es/guias/frecuencia-cardiaca-normal.html"
+    }
+  ]
+}

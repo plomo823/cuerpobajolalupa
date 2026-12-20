@@ -111,6 +111,8 @@ PORTADAS = {
         sub="Sin diabetes: menos de 140 mg/dL a las 2 horas (ADA)", dibujo=("glucometro", "140")),
     "hipoglucemia-sintomas-que-hacer": dict(tema="diabetes", titular="¿Temblor y sudor frío? ¿Azúcar baja?",
         sub="Hipoglucemia: menos de 70 mg/dL. Qué hacer paso a paso", dibujo=("glucometro", "62")),
+    "alimentos-que-suben-el-colesterol": dict(tema="colesterol", titular="¿Qué alimentos suben el colesterol?",
+        sub="Grasa saturada: menos del 10 % de las calorías", dibujo=("mantequilla_huevo",)),
     "dieta-diabetes-tipo-2": dict(tema="diabetes", titular="¿Qué puedes comer si tienes diabetes?",
         sub="Medio plato de verdura, un cuarto de proteína y un cuarto de hidratos", dibujo=("plato_diabetes",)),
 }
@@ -487,6 +489,22 @@ def piernas_cama(c, fondo):
         '<ellipse cx="345" cy="300" rx="12" ry="20" fill="#f2c9a5" transform="rotate(20 345 300)"/>'
         + ondas +
         f'<path d="M260 205 l18 -18 M372 270 l18 -6 M366 330 l16 10" stroke="#fff" stroke-width="6" stroke-linecap="round"/>'
+    )
+
+
+def mantequilla_huevo(c):
+    """Mantequilla, huevo frito y flecha de LDL que sube."""
+    return (
+        '<ellipse cx="200" cy="330" rx="160" ry="22" fill="#fff" opacity=".9"/>'
+        '<path d="M60 250 l30 -40 h150 l-30 40 Z" fill="#fff3b0"/>'
+        '<rect x="60" y="250" width="150" height="70" rx="6" fill="#ffd23f"/>'
+        '<path d="M210 250 l30 -40 v70 l-30 40 Z" fill="#e8b04a"/>'
+        '<path d="M105 230 h60" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/>'
+        '<path d="M262 200 c-30 -10 -40 30 -20 50 c-10 30 30 50 55 35 c30 15 60 -10 50 -40 c25 -20 5 -60 -25 -50 c-15 -25 -50 -20 -60 5 Z" fill="#fff"/>'
+        '<circle cx="290" cy="235" r="26" fill="#f2a52b"/><circle cx="282" cy="227" r="7" fill="#ffd37a"/>'
+        f'<rect x="250" y="60" width="120" height="72" rx="14" fill="{INK}"/>'
+        '<text x="292" y="108" font-size="30" font-weight="900" fill="#ffd23f" text-anchor="middle">LDL</text>'
+        '<path d="M345 118 v-40 M332 92 l13 -14 l13 14" fill="none" stroke="#ff6b6b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
     )
 
 

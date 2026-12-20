@@ -198,8 +198,12 @@
     {
       "id": "habitos",
       "nombre": "Hábitos",
-      "descripcion": "Sal, potasio, alcohol, café, dieta DASH, vitaminas y minerales",
+      "descripcion": "Alimentos que suben el colesterol, sal, dieta DASH, potasio, alcohol, café y magnesio",
       "guias": [
+        {
+          "archivo": "alimentos-que-suben-el-colesterol.html",
+          "corto": "Alimentos que suben el colesterol"
+        },
         {
           "archivo": "cuanta-sal-al-dia.html",
           "corto": "Cuánta sal al día"
