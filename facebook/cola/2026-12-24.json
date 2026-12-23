@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-24",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "fibrilacion-auricular.html",
+      "texto": "¿Sabías que la arritmia más frecuente muchas veces no da ningún síntoma? La fibrilación auricular la tiene en torno al 4,4 % de los mayores de 40 en España, casi el 18 % a partir de los 80, y según los CDC multiplica por unas cinco el riesgo de ictus. En la guía explicamos cómo se nota, los 4 tipos y cómo se trata.\n\nGuía completa: https://cuerpobajolalupa.es/guias/fibrilacion-auricular.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "colesterol-hdl-bajo.html",
+      "texto": "¿Tu colesterol «bueno» ha salido bajo? MedlinePlus lo considera bajo por debajo de 40 mg/dL en los hombres y de 50 en las mujeres, y lo ideal es 60 o más. Se sube sobre todo con ejercicio, perdiendo cintura, dejando el tabaco y cambiando el tipo de grasa.\n\nGuía completa: https://cuerpobajolalupa.es/guias/colesterol-hdl-bajo.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "insomnio.html",
+      "texto": "¿Cuándo deja el insomnio de ser «una mala racha»? Se habla de insomnio crónico cuando ocurre 3 o más noches por semana durante más de 3 meses. El tratamiento que suele recomendarse primero no es una pastilla, sino la terapia cognitivo-conductual para el insomnio.\n\nGuía completa: https://cuerpobajolalupa.es/guias/insomnio.html"
+    }
+  ]
+}
