@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-25",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "insuficiencia-cardiaca-sintomas.html",
+      "texto": "¿Te cansas antes, te falta el aire al tumbarte y se te hinchan los tobillos por la tarde? Esa combinación es típica de la insuficiencia cardíaca, que en España tiene casi el 2 % de los adultos. Un truco sencillo si ya la tienes: pesarte cada mañana y avisar al médico si subes más de 1 kg en un día o 2 kg en una semana.\n\nGuía completa: https://cuerpobajolalupa.es/guias/insuficiencia-cardiaca-sintomas.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "tension-baja.html",
+      "texto": "¿Te mareas al levantarte rápido del sofá? Suele ser la llamada hipotensión ortostática: al ponerte de pie, la tensión baja más de lo normal durante unos segundos. Se habla de tensión baja por debajo de 90/60, y si la tienes siempre así sin síntomas, suele ser normal para ti.\n\nGuía completa: https://cuerpobajolalupa.es/guias/tension-baja.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "ronquidos.html",
+      "texto": "¿Por qué se ronca más después de una cena con vino? El alcohol relaja los músculos de la garganta, y Mayo Clinic aconseja no beberlo al menos 2 horas antes de acostarse. Si además hay pausas al respirar o mucho sueño de día, conviene consultar por si es apnea.\n\nGuía completa: https://cuerpobajolalupa.es/guias/ronquidos.html"
+    }
+  ]
+}

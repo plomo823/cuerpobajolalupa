@@ -43,7 +43,7 @@
     {
       "id": "corazon",
       "nombre": "Corazón",
-      "descripcion": "Síntomas de infarto, pulsaciones normales, palpitaciones, fibrilación auricular y caminar para cuidar el corazón",
+      "descripcion": "Síntomas de infarto, pulsaciones normales, palpitaciones, fibrilación auricular, insuficiencia cardíaca y caminar para cuidar el corazón",
       "guias": [
         {
           "archivo": "sintomas-infarto.html",
@@ -60,6 +60,10 @@
         {
           "archivo": "fibrilacion-auricular.html",
           "corto": "Fibrilación auricular"
+        },
+        {
+          "archivo": "insuficiencia-cardiaca-sintomas.html",
+          "corto": "Insuficiencia cardíaca"
         },
         {
           "archivo": "caminar-corazon.html",

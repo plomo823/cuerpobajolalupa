@@ -41,6 +41,8 @@ PORTADAS = {
         sub="Gota: síntomas, qué hacer en un ataque y cómo prevenirla", dibujo=("pie_gota",)),
     "acido-urico-alto": dict(tema="metabolismo", titular="¿Tienes el ácido úrico alto?",
         sub="Valores normales, causas y relación con la gota", dibujo=("tubo_cristales",)),
+    "insuficiencia-cardiaca-sintomas": dict(tema="corazon", titular="¿Te ahogas y se hinchan tus tobillos?",
+        sub="Insuficiencia cardíaca: casi 2 % de adultos", dibujo=("corazon_ecg",)),
     "fibrilacion-auricular": dict(tema="corazon", titular="¿Tu pulso va irregular?",
         sub="Fibrilación auricular: x5 el riesgo de ictus", dibujo=("corazon_ecg",)),
     'palpitaciones-cardiacas': dict(tema="corazon", titular="¿Notas latidos extraños?", sub="Qué observar y cuándo llamar al 112", dibujo=("corazon_ecg",)),
