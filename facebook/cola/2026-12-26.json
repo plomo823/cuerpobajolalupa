@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-26",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "angina-de-pecho.html",
+      "texto": "¿Notas un peso u opresión en el pecho al subir una cuesta que se te pasa al parar? Puede ser una angina de pecho: al corazón le llega menos sangre de la que necesita. En la angina estable el dolor suele durar unos minutos y ceder con reposo; si es nuevo, va a más o aparece en reposo, llama al 112.\n\nGuía completa: https://cuerpobajolalupa.es/guias/angina-de-pecho.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "hipercolesterolemia-familiar.html",
+      "texto": "¿Tienes el colesterol alto aunque comas bien y hagas ejercicio? Puede ser hipercolesterolemia familiar, una alteración genética que afecta aproximadamente a 1 de cada 200 a 311 personas. Los CDC la sospechan con un LDL por encima de 190 mg/dL en adultos, sobre todo si en la familia hay infartos a edades tempranas.\n\nGuía completa: https://cuerpobajolalupa.es/guias/hipercolesterolemia-familiar.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "prediabetes.html",
+      "texto": "¿Te ha salido la glucosa en ayunas entre 100 y 125 mg/dL? Eso se considera prediabetes: no es diabetes, pero es un aviso. En el gran estudio de prevención que citan los CDC, perder entre un 5 y un 7 % del peso y moverse más redujo el riesgo de diabetes un 58 %.\n\nGuía completa: https://cuerpobajolalupa.es/guias/prediabetes.html"
+    }
+  ]
+}

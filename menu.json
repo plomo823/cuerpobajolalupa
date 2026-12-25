@@ -66,6 +66,10 @@
           "corto": "Insuficiencia cardíaca"
         },
         {
+          "archivo": "angina-de-pecho.html",
+          "corto": "Angina de pecho"
+        },
+        {
           "archivo": "caminar-corazon.html",
           "corto": "Caminar y salud del corazón"
         }
