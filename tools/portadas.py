@@ -43,6 +43,8 @@ PORTADAS = {
         sub="Valores normales, causas y relación con la gota", dibujo=("tubo_cristales",)),
     "insuficiencia-cardiaca-sintomas": dict(tema="corazon", titular="¿Te ahogas y se hinchan tus tobillos?",
         sub="Insuficiencia cardíaca: casi 2 % de adultos", dibujo=("corazon_ecg",)),
+    "taquicardia": dict(tema="corazon", titular="¿Más de 100 pulsaciones en reposo?",
+        sub="Taquicardia: causas, tipos y cuándo es peligrosa", dibujo=("reloj_pulso", "+100")),
     "angina-de-pecho": dict(tema="corazon", titular="¿Opresión en el pecho al esforzarte?",
         sub="Angina estable: suele ceder en minutos con reposo", dibujo=("corazon_ecg",)),
     "fibrilacion-auricular": dict(tema="corazon", titular="¿Tu pulso va irregular?",

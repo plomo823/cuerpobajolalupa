@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-27",
+  "publicaciones": [
+    {
+      "hora": "10:00",
+      "guia": "taquicardia.html",
+      "texto": "¿A partir de cuántas pulsaciones se habla de taquicardia? En un adulto, cuando el corazón late a más de 100 veces por minuto en reposo; lo normal es entre 60 y 100. Muchas veces es una respuesta normal a los nervios, la fiebre o el café, pero si los episodios se repiten conviene estudiarlos, y con dolor en el pecho, ahogo o desmayo hay que llamar al 112.\n\nGuía completa: https://cuerpobajolalupa.es/guias/taquicardia.html"
+    },
+    {
+      "hora": "14:00",
+      "guia": "colesterol-valores-normales.html",
+      "texto": "¿Sabes leer tu análisis de colesterol? Como referencia general en adultos, MedlinePlus da colesterol total por debajo de 200 mg/dL, LDL por debajo de 100, HDL de 60 o más y triglicéridos por debajo de 150. Tu objetivo de LDL puede ser más bajo si tu riesgo cardiovascular es alto: eso lo fija tu médico.\n\nGuía completa: https://cuerpobajolalupa.es/guias/colesterol-valores-normales.html"
+    },
+    {
+      "hora": "20:00",
+      "guia": "dormir-corazon.html",
+      "texto": "¿Cuántas horas duermes de verdad? La Asociación Americana del Corazón recomienda de 7 a 9 horas a los adultos y de 8 a 10 a los adolescentes. Dormir poco de forma habitual también pasa factura al corazón.\n\nGuía completa: https://cuerpobajolalupa.es/guias/dormir-corazon.html"
+    }
+  ]
+}

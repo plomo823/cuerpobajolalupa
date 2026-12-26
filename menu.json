@@ -1,246 +1,250 @@
 {
-  "_instrucciones": "Cada guía nueva se añade aquí, en su tema, con su archivo (sin /guias/) y un título corto para el menú. Después ejecuta: python tools/build.py",
-  "temas": [
+ "_instrucciones": "Cada guía nueva se añade aquí, en su tema, con su archivo (sin /guias/) y un título corto para el menú. Después ejecuta: python tools/build.py",
+ "temas": [
+  {
+   "id": "tension",
+   "nombre": "Tensión",
+   "descripcion": "Valores normales, 140/90, mínima alta, en jóvenes, embarazo, síntomas, tensión baja y cómo medirla en casa",
+   "guias": [
     {
-      "id": "tension",
-      "nombre": "Tensión",
-      "descripcion": "Valores normales, 140/90, mínima alta, en jóvenes, embarazo, síntomas, tensión baja y cómo medirla en casa",
-      "guias": [
-        {
-          "archivo": "tension-arterial-valores-normales.html",
-          "corto": "Tensión arterial normal"
-        },
-        {
-          "archivo": "tension-140-90-es-alta.html",
-          "corto": "Tensión 140/90: ¿es alta?"
-        },
-        {
-          "archivo": "tension-minima-alta.html",
-          "corto": "Tensión mínima alta"
-        },
-        {
-          "archivo": "tension-alta-embarazo.html",
-          "corto": "Tensión alta en el embarazo"
-        },
-        {
-          "archivo": "tension-alta-jovenes.html",
-          "corto": "Tensión alta en jóvenes"
-        },
-        {
-          "archivo": "tension-alta-sintomas.html",
-          "corto": "Tensión alta: síntomas"
-        },
-        {
-          "archivo": "tension-baja.html",
-          "corto": "Tensión baja (hipotensión)"
-        },
-        {
-          "archivo": "presion-en-casa.html",
-          "corto": "Medir la tensión en casa"
-        }
-      ]
+     "archivo": "tension-arterial-valores-normales.html",
+     "corto": "Tensión arterial normal"
     },
     {
-      "id": "corazon",
-      "nombre": "Corazón",
-      "descripcion": "Síntomas de infarto, pulsaciones normales, palpitaciones, fibrilación auricular, insuficiencia cardíaca y caminar para cuidar el corazón",
-      "guias": [
-        {
-          "archivo": "sintomas-infarto.html",
-          "corto": "Síntomas de infarto"
-        },
-        {
-          "archivo": "frecuencia-cardiaca-normal.html",
-          "corto": "Pulsaciones normales"
-        },
-        {
-          "archivo": "palpitaciones-cardiacas.html",
-          "corto": "Palpitaciones cardíacas"
-        },
-        {
-          "archivo": "fibrilacion-auricular.html",
-          "corto": "Fibrilación auricular"
-        },
-        {
-          "archivo": "insuficiencia-cardiaca-sintomas.html",
-          "corto": "Insuficiencia cardíaca"
-        },
-        {
-          "archivo": "angina-de-pecho.html",
-          "corto": "Angina de pecho"
-        },
-        {
-          "archivo": "caminar-corazon.html",
-          "corto": "Caminar y salud del corazón"
-        }
-      ]
+     "archivo": "tension-140-90-es-alta.html",
+     "corto": "Tensión 140/90: ¿es alta?"
     },
     {
-      "id": "colesterol",
-      "nombre": "Colesterol",
-      "descripcion": "LDL, HDL, triglicéridos, colesterol genético y cómo bajarlos",
-      "guias": [
-        {
-          "archivo": "colesterol-valores-normales.html",
-          "corto": "Colesterol: valores normales"
-        },
-        {
-          "archivo": "colesterol-240-es-malo.html",
-          "corto": "Colesterol 200, 240 o 300"
-        },
-        {
-          "archivo": "colesterol-ldl-alto.html",
-          "corto": "Colesterol LDL alto"
-        },
-        {
-          "archivo": "colesterol-no-hdl.html",
-          "corto": "Colesterol no HDL"
-        },
-        {
-          "archivo": "colesterol-hdl-bajo.html",
-          "corto": "Colesterol HDL bajo"
-        },
-        {
-          "archivo": "como-bajar-el-colesterol.html",
-          "corto": "Cómo bajar el colesterol"
-        },
-        {
-          "archivo": "trigliceridos-altos.html",
-          "corto": "Triglicéridos altos"
-        },
-        {
-          "archivo": "hipercolesterolemia-familiar.html",
-          "corto": "Hipercolesterolemia familiar"
-        }
-      ]
+     "archivo": "tension-minima-alta.html",
+     "corto": "Tensión mínima alta"
     },
     {
-      "id": "diabetes",
-      "nombre": "Diabetes",
-      "descripcion": "Síntomas de diabetes, qué comer, glucosa en ayunas y después de comer, hipoglucemia, HbA1c, prediabetes y resistencia a la insulina",
-      "guias": [
-        {
-          "archivo": "sintomas-diabetes-tipo-2.html",
-          "corto": "Síntomas de diabetes tipo 2"
-        },
-        {
-          "archivo": "dieta-diabetes-tipo-2.html",
-          "corto": "Qué comer con diabetes"
-        },
-        {
-          "archivo": "glucosa-ayunas-valores-normales.html",
-          "corto": "Glucosa en ayunas"
-        },
-        {
-          "archivo": "glucosa-despues-de-comer.html",
-          "corto": "Glucosa después de comer"
-        },
-        {
-          "archivo": "hipoglucemia-sintomas-que-hacer.html",
-          "corto": "Hipoglucemia (azúcar baja)"
-        },
-        {
-          "archivo": "hemoglobina-glicosilada-hba1c.html",
-          "corto": "Hemoglobina glicosilada (HbA1c)"
-        },
-        {
-          "archivo": "prediabetes.html",
-          "corto": "Prediabetes"
-        },
-        {
-          "archivo": "resistencia-a-la-insulina.html",
-          "corto": "Resistencia a la insulina"
-        }
-      ]
+     "archivo": "tension-alta-embarazo.html",
+     "corto": "Tensión alta en el embarazo"
     },
     {
-      "id": "metabolismo",
-      "nombre": "Metabolismo",
-      "descripcion": "Síndrome metabólico, hígado graso, ácido úrico y gota",
-      "guias": [
-        {
-          "archivo": "sindrome-metabolico.html",
-          "corto": "Síndrome metabólico"
-        },
-        {
-          "archivo": "higado-graso.html",
-          "corto": "Hígado graso"
-        },
-        {
-          "archivo": "acido-urico-alto.html",
-          "corto": "Ácido úrico alto"
-        },
-        {
-          "archivo": "gota-sintomas-que-hacer.html",
-          "corto": "Gota: síntomas y ataque"
-        }
-      ]
+     "archivo": "tension-alta-jovenes.html",
+     "corto": "Tensión alta en jóvenes"
     },
     {
-      "id": "sueno",
-      "nombre": "Sueño",
-      "descripcion": "Horas de sueño, insomnio, ronquidos, apnea, somnolencia y piernas inquietas",
-      "guias": [
-        {
-          "archivo": "apnea-del-sueno.html",
-          "corto": "Apnea del sueño"
-        },
-        {
-          "archivo": "ronquidos.html",
-          "corto": "Ronquidos"
-        },
-        {
-          "archivo": "dormir-corazon.html",
-          "corto": "Cuántas horas dormir"
-        },
-        {
-          "archivo": "insomnio.html",
-          "corto": "Insomnio"
-        },
-        {
-          "archivo": "somnolencia-diurna.html",
-          "corto": "Somnolencia durante el día"
-        },
-        {
-          "archivo": "piernas-inquietas.html",
-          "corto": "Piernas inquietas"
-        }
-      ]
+     "archivo": "tension-alta-sintomas.html",
+     "corto": "Tensión alta: síntomas"
     },
     {
-      "id": "habitos",
-      "nombre": "Hábitos",
-      "descripcion": "Alimentos que suben el colesterol, sal, dieta DASH, potasio, alcohol, café y magnesio",
-      "guias": [
-        {
-          "archivo": "alimentos-que-suben-el-colesterol.html",
-          "corto": "Alimentos que suben el colesterol"
-        },
-        {
-          "archivo": "cuanta-sal-al-dia.html",
-          "corto": "Cuánta sal al día"
-        },
-        {
-          "archivo": "dieta-dash.html",
-          "corto": "Dieta DASH"
-        },
-        {
-          "archivo": "alimentos-ricos-en-potasio.html",
-          "corto": "Alimentos ricos en potasio"
-        },
-        {
-          "archivo": "alcohol-y-tension-arterial.html",
-          "corto": "Alcohol y tensión"
-        },
-        {
-          "archivo": "cafe-y-tension-arterial.html",
-          "corto": "Café y tensión"
-        },
-        {
-          "archivo": "magnesio-para-que-sirve.html",
-          "corto": "Magnesio: para qué sirve"
-        }
-      ]
+     "archivo": "tension-baja.html",
+     "corto": "Tensión baja (hipotensión)"
+    },
+    {
+     "archivo": "presion-en-casa.html",
+     "corto": "Medir la tensión en casa"
     }
-  ]
+   ]
+  },
+  {
+   "id": "corazon",
+   "nombre": "Corazón",
+   "descripcion": "Síntomas de infarto, pulsaciones normales, taquicardia, palpitaciones, fibrilación auricular, insuficiencia cardíaca, angina y caminar para cuidar el corazón",
+   "guias": [
+    {
+     "archivo": "sintomas-infarto.html",
+     "corto": "Síntomas de infarto"
+    },
+    {
+     "archivo": "frecuencia-cardiaca-normal.html",
+     "corto": "Pulsaciones normales"
+    },
+    {
+     "archivo": "palpitaciones-cardiacas.html",
+     "corto": "Palpitaciones cardíacas"
+    },
+    {
+     "archivo": "fibrilacion-auricular.html",
+     "corto": "Fibrilación auricular"
+    },
+    {
+     "archivo": "insuficiencia-cardiaca-sintomas.html",
+     "corto": "Insuficiencia cardíaca"
+    },
+    {
+     "archivo": "angina-de-pecho.html",
+     "corto": "Angina de pecho"
+    },
+    {
+     "archivo": "taquicardia.html",
+     "corto": "Taquicardia"
+    },
+    {
+     "archivo": "caminar-corazon.html",
+     "corto": "Caminar y salud del corazón"
+    }
+   ]
+  },
+  {
+   "id": "colesterol",
+   "nombre": "Colesterol",
+   "descripcion": "LDL, HDL, triglicéridos, colesterol genético y cómo bajarlos",
+   "guias": [
+    {
+     "archivo": "colesterol-valores-normales.html",
+     "corto": "Colesterol: valores normales"
+    },
+    {
+     "archivo": "colesterol-240-es-malo.html",
+     "corto": "Colesterol 200, 240 o 300"
+    },
+    {
+     "archivo": "colesterol-ldl-alto.html",
+     "corto": "Colesterol LDL alto"
+    },
+    {
+     "archivo": "colesterol-no-hdl.html",
+     "corto": "Colesterol no HDL"
+    },
+    {
+     "archivo": "colesterol-hdl-bajo.html",
+     "corto": "Colesterol HDL bajo"
+    },
+    {
+     "archivo": "como-bajar-el-colesterol.html",
+     "corto": "Cómo bajar el colesterol"
+    },
+    {
+     "archivo": "trigliceridos-altos.html",
+     "corto": "Triglicéridos altos"
+    },
+    {
+     "archivo": "hipercolesterolemia-familiar.html",
+     "corto": "Hipercolesterolemia familiar"
+    }
+   ]
+  },
+  {
+   "id": "diabetes",
+   "nombre": "Diabetes",
+   "descripcion": "Síntomas de diabetes, qué comer, glucosa en ayunas y después de comer, hipoglucemia, HbA1c, prediabetes y resistencia a la insulina",
+   "guias": [
+    {
+     "archivo": "sintomas-diabetes-tipo-2.html",
+     "corto": "Síntomas de diabetes tipo 2"
+    },
+    {
+     "archivo": "dieta-diabetes-tipo-2.html",
+     "corto": "Qué comer con diabetes"
+    },
+    {
+     "archivo": "glucosa-ayunas-valores-normales.html",
+     "corto": "Glucosa en ayunas"
+    },
+    {
+     "archivo": "glucosa-despues-de-comer.html",
+     "corto": "Glucosa después de comer"
+    },
+    {
+     "archivo": "hipoglucemia-sintomas-que-hacer.html",
+     "corto": "Hipoglucemia (azúcar baja)"
+    },
+    {
+     "archivo": "hemoglobina-glicosilada-hba1c.html",
+     "corto": "Hemoglobina glicosilada (HbA1c)"
+    },
+    {
+     "archivo": "prediabetes.html",
+     "corto": "Prediabetes"
+    },
+    {
+     "archivo": "resistencia-a-la-insulina.html",
+     "corto": "Resistencia a la insulina"
+    }
+   ]
+  },
+  {
+   "id": "metabolismo",
+   "nombre": "Metabolismo",
+   "descripcion": "Síndrome metabólico, hígado graso, ácido úrico y gota",
+   "guias": [
+    {
+     "archivo": "sindrome-metabolico.html",
+     "corto": "Síndrome metabólico"
+    },
+    {
+     "archivo": "higado-graso.html",
+     "corto": "Hígado graso"
+    },
+    {
+     "archivo": "acido-urico-alto.html",
+     "corto": "Ácido úrico alto"
+    },
+    {
+     "archivo": "gota-sintomas-que-hacer.html",
+     "corto": "Gota: síntomas y ataque"
+    }
+   ]
+  },
+  {
+   "id": "sueno",
+   "nombre": "Sueño",
+   "descripcion": "Horas de sueño, insomnio, ronquidos, apnea, somnolencia y piernas inquietas",
+   "guias": [
+    {
+     "archivo": "apnea-del-sueno.html",
+     "corto": "Apnea del sueño"
+    },
+    {
+     "archivo": "ronquidos.html",
+     "corto": "Ronquidos"
+    },
+    {
+     "archivo": "dormir-corazon.html",
+     "corto": "Cuántas horas dormir"
+    },
+    {
+     "archivo": "insomnio.html",
+     "corto": "Insomnio"
+    },
+    {
+     "archivo": "somnolencia-diurna.html",
+     "corto": "Somnolencia durante el día"
+    },
+    {
+     "archivo": "piernas-inquietas.html",
+     "corto": "Piernas inquietas"
+    }
+   ]
+  },
+  {
+   "id": "habitos",
+   "nombre": "Hábitos",
+   "descripcion": "Alimentos que suben el colesterol, sal, dieta DASH, potasio, alcohol, café y magnesio",
+   "guias": [
+    {
+     "archivo": "alimentos-que-suben-el-colesterol.html",
+     "corto": "Alimentos que suben el colesterol"
+    },
+    {
+     "archivo": "cuanta-sal-al-dia.html",
+     "corto": "Cuánta sal al día"
+    },
+    {
+     "archivo": "dieta-dash.html",
+     "corto": "Dieta DASH"
+    },
+    {
+     "archivo": "alimentos-ricos-en-potasio.html",
+     "corto": "Alimentos ricos en potasio"
+    },
+    {
+     "archivo": "alcohol-y-tension-arterial.html",
+     "corto": "Alcohol y tensión"
+    },
+    {
+     "archivo": "cafe-y-tension-arterial.html",
+     "corto": "Café y tensión"
+    },
+    {
+     "archivo": "magnesio-para-que-sirve.html",
+     "corto": "Magnesio: para qué sirve"
+    }
+   ]
+  }
+ ]
 }
